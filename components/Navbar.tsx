@@ -19,7 +19,7 @@ export default function Navbar({ home = "ugc" }: { home?: string }) {
   const otherLocale = locale === "fr" ? "en" : "fr";
 
   return (
-    <header className="fixed top-0 left-0 w-full z-50 bg-bg/80 backdrop-blur-md border-b border-white/5">
+    <header className="fixed top-0 left-0 w-full z-50 bg-ink text-white">
       <div className="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
         <Link href={`/${locale}/${home}`} className="flex items-center">
           <Image
@@ -36,7 +36,7 @@ export default function Navbar({ home = "ugc" }: { home?: string }) {
             <a
               key={link.href}
               href={link.href}
-              className="text-sm text-text-muted hover:text-text transition-colors"
+              className="text-[15px] font-bold text-white hover:text-primary transition-colors"
             >
               {link.label}
             </a>
@@ -44,21 +44,22 @@ export default function Navbar({ home = "ugc" }: { home?: string }) {
 
           <Link
             href={`/${otherLocale}/${home}`}
-            className="text-sm text-text-muted hover:text-text transition-colors uppercase"
+            className="text-[15px] font-bold text-white hover:text-primary transition-colors uppercase"
           >
             {otherLocale}
           </Link>
 
           <a
             href="#contact"
-            className="bg-primary hover:bg-primary-light text-text-inverted text-sm font-medium px-4 py-2 rounded-full transition-colors"
+            className="bg-primary hover:bg-primary-light text-text-inverted text-[15px] font-bold px-5 py-3 rounded-xl transition-colors"
           >
             {t("cta")}
           </a>
         </nav>
 
         <button
-          className="md:hidden text-text cursor-pointer"
+          className="md:hidden text-xl w-10 h-10 cursor-pointer"
+          aria-expanded={open}
           onClick={() => setOpen(!open)}
         >
           {open ? "✕" : "☰"}
@@ -72,7 +73,7 @@ export default function Navbar({ home = "ugc" }: { home?: string }) {
               key={link.href}
               href={link.href}
               onClick={() => setOpen(false)}
-              className="text-sm text-text-muted"
+              className="font-bold text-white"
             >
               {link.label}
             </a>
@@ -80,7 +81,7 @@ export default function Navbar({ home = "ugc" }: { home?: string }) {
           <Link
             href={`/${otherLocale}/${home}`}
             onClick={() => setOpen(false)}
-            className="text-sm text-text-muted uppercase"
+            className="font-bold text-white uppercase"
           >
             {otherLocale}
           </Link>

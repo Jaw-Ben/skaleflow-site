@@ -1,10 +1,32 @@
 {
+  "meta": {
+    "home": {
+      "title": "SkaleFlow — Vidéos UGC et développement web",
+      "description": "Production de vidéos UGC pour Meta et TikTok, et création de sites web professionnels sur mesure."
+    },
+    "ugc": {
+      "title": "Production de vidéos UGC pour Meta et TikTok | SkaleFlow",
+      "description": "Des vidéos publicitaires UGC pour votre marque DTC, livrées prêtes à diffuser. De 15 à 30 vidéos par mois, à partir de 990 € par mois."
+    },
+    "dev": {
+      "title": "Création de site web professionnel sur mesure | SkaleFlow",
+      "description": "Sites vitrines sur mesure pour les entreprises qui démarrent, maintenance et SEO local. On s'occupe du design, de la mise en ligne et de l'hébergement."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité | SkaleFlow",
+      "description": "Quelles données SkaleFlow collecte, pourquoi, et comment exercer vos droits."
+    },
+    "legal": {
+      "title": "Mentions légales | SkaleFlow",
+      "description": "Éditeur, hébergeur et informations légales du site SkaleFlow."
+    }
+  },
   "start": {
     "title": "Comment pouvons-nous vous aider ?",
     "subtitle": "Choisissez le service qui vous intéresse.",
     "ugc": {
       "title": "Publicités UGC",
-      "description": "Production UGC & media buying Meta/TikTok pour scaler votre marque DTC.",
+      "description": "Production de vidéos UGC pour Meta et TikTok, pour scaler votre marque DTC.",
       "cta": "Découvrir"
     },
     "dev": {
@@ -26,7 +48,7 @@
     },
     "about": {
       "badge": "Pourquoi nous",
-      "title": "Votre site, sans prise de tête",
+      "title": "Votre site, en toute simplicité",
       "introBefore": "Un site qui inspire confiance et",
       "introHighlight": "transforme les visiteurs en clients",
       "paragraph1": "Quand on lance son activité, on n'a pas le temps de gérer un projet web. On s'occupe de tout : design, mise en ligne, nom de domaine et hébergement.",
@@ -104,7 +126,7 @@
     "badge": "Growth Partner Agency",
     "titleBefore": "On scale votre marque DTC avec du",
     "titleHighlight": "contenu qui convertit",
-    "description": "Production UGC & media buying Meta/TikTok — tout sous un même toit pour accélérer votre acquisition.",
+    "description": "Production de vidéos UGC pour Meta et TikTok — livrées prêtes à diffuser pour accélérer votre acquisition.",
     "ctaPrimary": "Réserver un appel",
     "ctaSecondary": "Voir nos services"
   },
@@ -113,21 +135,21 @@
     "title": "Une équipe qui aide les marques à vendre plus, en ligne",
     "introBefore": "SkaleFlow travaille avec des marques qui vendent leurs produits",
     "introHighlight": "directement sur internet",
-    "paragraph1": "Notre mission : créer des vidéos publicitaires qui donnent envie d'acheter, puis les diffuser au bon moment, aux bonnes personnes et au bon prix sur Instagram et TikTok. Notre objectif est de générer des ventes, pas seulement des vues.",
+    "paragraph1": "Notre mission : créer des vidéos publicitaires qui donnent envie d'acheter, pensées pour Instagram et TikTok. On s'occupe de la production, vous gardez la main sur la diffusion. Notre objectif : des contenus faits pour vendre, pas seulement pour faire des vues.",
     "paragraph2": "Notre différence tient à l'authenticité : on tourne des contenus adaptés au public, qui ressemblent à ce que pourrait poster un créateur de contenu pour capter l'attention sans la forcer."
   },
   "services": {
     "badge": "Nos offres",
     "title": "Choisissez votre niveau de croissance",
     "recommendedBadge": "Recommandé",
+    "intro": "Des vidéos publicitaires générées par IA, pensées pour convertir sur Meta et TikTok — livrées en volume, prêtes à diffuser.",
     "offers": [
       {
-        "tier": "Offre Classique",
-        "title": "Production UGC",
-        "price": "À partir de 800€ HT/mois",
-        "description": "Des vidéos publicitaires générées par IA, pensées pour convertir sur Meta et TikTok — livrées en volume, prêtes à diffuser.",
+        "tier": "15 vidéos par mois",
+        "title": "Essentiel",
+        "price": "990 €",
+        "period": "par mois",
         "features": [
-          "15 à 30 vidéos par mois",
           "Production IA, supervisée et affinée par notre équipe",
           "Créateurs de contenu humains sur demande si le besoin l'exige",
           "Formats optimisés Meta & TikTok"
@@ -135,17 +157,40 @@
         "cta": "Réserver un appel"
       },
       {
-        "tier": "Offre Premium",
-        "title": "Partenariat de Croissance",
-        "price": "Sur devis",
-        "description": "L'offre complète : production, diffusion et stratégie. On ne se contente pas de créer du contenu, on pilote votre croissance de bout en bout.",
+        "tier": "20 vidéos par mois",
+        "title": "Croissance",
+        "price": "1 320 €",
+        "period": "par mois",
         "features": [
-          "Production UGC incluse",
-          "Media buying & diffusion Meta/TikTok",
-          "Stratégie d'acquisition sur-mesure",
-          "Reporting et optimisation continue"
+          "Production IA, supervisée et affinée par notre équipe",
+          "Créateurs de contenu humains sur demande si le besoin l'exige",
+          "Formats optimisés Meta & TikTok"
         ],
-        "cta": "Devenir partenaire"
+        "cta": "Réserver un appel"
+      },
+      {
+        "tier": "25 vidéos par mois",
+        "title": "Performance",
+        "price": "1 650 €",
+        "period": "par mois",
+        "features": [
+          "Production IA, supervisée et affinée par notre équipe",
+          "Créateurs de contenu humains sur demande si le besoin l'exige",
+          "Formats optimisés Meta & TikTok"
+        ],
+        "cta": "Réserver un appel"
+      },
+      {
+        "tier": "30 vidéos par mois",
+        "title": "Volume",
+        "price": "2 000 €",
+        "period": "par mois",
+        "features": [
+          "Production IA, supervisée et affinée par notre équipe",
+          "Créateurs de contenu humains sur demande si le besoin l'exige",
+          "Formats optimisés Meta & TikTok"
+        ],
+        "cta": "Réserver un appel"
       }
     ]
   },
@@ -158,22 +203,22 @@
       {
         "number": "01",
         "title": "Audit & Stratégie",
-        "description": "Analyse de votre marque, de votre situation et de vos demandes pour construire un plan d'acquisition sur-mesure."
+        "description": "Analyse de votre marque, de vos produits et de vos demandes pour définir les angles et les messages de vos vidéos."
       },
       {
         "number": "02",
         "title": "Production",
-        "description": "Livraisons des premiers lots de contenu UGC, testés en amont sur des formats à fort potentiel."
+        "description": "Création de vos vidéos UGC, supervisées et affinées par notre équipe, dans des formats adaptés à Meta et TikTok."
       },
       {
         "number": "03",
-        "title": "Diffusion",
-        "description": "Lancement des campagnes Meta & TikTok avec une structure de test rigoureuse pour identifier rapidement les créas gagnantes."
+        "title": "Livraison",
+        "description": "Vous recevez vos vidéos prêtes à diffuser, à utiliser dans vos propres campagnes."
       },
       {
         "number": "04",
-        "title": "Optimisation continue",
-        "description": "Itération hebdomadaire sur les budgets, audiences et pubs — la production ne s'arrête jamais, la performance non plus."
+        "title": "Renouvellement",
+        "description": "Chaque mois, de nouvelles vidéos selon votre forfait, ajustées en fonction de vos retours."
       }
     ]
   },
