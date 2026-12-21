@@ -1,68 +1,167 @@
 /* Illustrations purement décoratives : aucun texte, ignorées par les lecteurs d'écran. */
+import { useId, type SVGProps } from "react";
+
+/* Les trois barres du logo SkaleFlow. */
+const BARS = [
+  "M46 325C103 325 138 285 140 218Q141 198 160 198H188Q200 198 199 210C190 290 150 342 90 342H46A8.5 8.5 0 0 1 46 325Z",
+  "M162 342C210 310 232 240 232 165V143Q232 120 255 120H273Q293 120 292 141C289 250 255 342 200 342Z",
+  "M256 342C305 290 324 200 324 110V52A26.5 26.5 0 0 1 377 52V315Q377 342 350 342Z",
+];
+
+/** Le symbole SkaleFlow en volume, effet verre bleu. */
+export function GlossMark(props: SVGProps<SVGSVGElement>) {
+  const id = useId();
+  return (
+    <svg viewBox="20 10 375 350" aria-hidden="true" {...props}>
+      <defs>
+        <linearGradient id={`${id}f`} x1="0" y1="0" x2=".5" y2="1">
+          <stop stopColor="#8fb0ff" />
+          <stop offset=".4" stopColor="#3355ff" />
+          <stop offset="1" stopColor="#0a16b4" />
+        </linearGradient>
+        <linearGradient id={`${id}s`} x1="0" y1="0" x2="1" y2="1">
+          <stop stopColor="#fff" stopOpacity=".95" />
+          <stop offset=".45" stopColor="#fff" stopOpacity=".08" />
+          <stop offset="1" stopColor="#9fd0ff" stopOpacity=".8" />
+        </linearGradient>
+        <filter id={`${id}b`} x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="9" />
+        </filter>
+        {BARS.map((d, i) => (
+          <clipPath key={i} id={`${id}c${i}`}>
+            <path d={d} />
+          </clipPath>
+        ))}
+      </defs>
+      {BARS.map((d, i) => (
+        <g key={i} clipPath={`url(#${id}c${i})`}>
+          <path d={d} fill={`url(#${id}f)`} />
+          <path d={d} fill="none" stroke="#050c78" strokeWidth="22" opacity=".55" filter={`url(#${id}b)`} transform="translate(-7 -9)" />
+          <path d={d} fill="none" stroke="#8fd3ff" strokeWidth="13" opacity=".9" filter={`url(#${id}b)`} transform="translate(5 7)" />
+          <path d={d} fill="none" stroke={`url(#${id}s)`} strokeWidth="3.5" />
+        </g>
+      ))}
+      <g fill="#fff" filter={`url(#${id}b)`} opacity=".75">
+        <ellipse cx="166" cy="222" rx="9" ry="16" />
+        <ellipse cx="258" cy="156" rx="9" ry="26" />
+        <ellipse cx="346" cy="82" rx="9" ry="40" />
+      </g>
+    </svg>
+  );
+}
 
 export function WebVisual({ className = "" }: { className?: string }) {
+  const id = useId();
   return (
-    <svg viewBox="0 0 600 440" className={`overflow-visible ${className}`} aria-hidden="true">
-      <path d="M-240 810L-20 350C90 120 210 60 330 130s190 60 310-90l240-300" fill="none" stroke="#fbbf24" strokeWidth="56" strokeLinecap="round" opacity=".5" />
-      <path d="M-170 580L-20 400C130 220 250 190 360 240s170 40 280-70l300-300" fill="none" stroke="#f59e0b" strokeWidth="22" strokeLinecap="round" opacity=".3" />
-      <rect x="48" y="70" width="450" height="300" rx="18" fill="#fff" stroke="#c9cee0" />
-      <circle cx="74" cy="94" r="5" fill="#fbbf24" />
-      <circle cx="91" cy="94" r="5" fill="#c9cee0" />
-      <circle cx="108" cy="94" r="5" fill="#c9cee0" />
-      <path d="M48 116h450" stroke="#dfe3ef" />
-      <rect x="76" y="148" width="150" height="16" rx="8" fill="#141926" />
-      <rect x="76" y="174" width="112" height="16" rx="8" fill="#f59e0b" />
-      <rect x="76" y="208" width="142" height="7" rx="3.5" fill="#c9cee0" />
-      <rect x="76" y="222" width="120" height="7" rx="3.5" fill="#c9cee0" />
-      <rect x="76" y="246" width="78" height="26" rx="7" fill="#141926" />
-      <rect x="254" y="140" width="216" height="132" rx="12" fill="#dfe3ef" />
-      <circle cx="428" cy="174" r="15" fill="#fff" />
-      <path d="M254 248l62-58 48 44 30-26 76 64H266a12 12 0 0 1-12-12z" fill="#f59e0b" opacity=".75" />
-      <rect x="76" y="294" width="122" height="52" rx="9" fill="#eceef5" />
-      <rect x="212" y="294" width="122" height="52" rx="9" fill="#eceef5" />
-      <rect x="348" y="294" width="122" height="52" rx="9" fill="#eceef5" />
-      <rect x="438" y="176" width="116" height="226" rx="20" fill="#141926" />
-      <rect x="445" y="183" width="102" height="212" rx="14" fill="#fff" />
-      <rect x="478" y="190" width="36" height="7" rx="3.5" fill="#141926" />
-      <rect x="456" y="212" width="66" height="10" rx="5" fill="#141926" />
-      <rect x="456" y="228" width="48" height="10" rx="5" fill="#f59e0b" />
-      <rect x="456" y="250" width="80" height="78" rx="9" fill="#dfe3ef" />
-      <path d="M456 312l24-26 20 20 14-12 22 34h-71a9 9 0 0 1-9-9z" fill="#f59e0b" opacity=".75" />
-      <rect x="456" y="340" width="80" height="6" rx="3" fill="#c9cee0" />
-      <rect x="456" y="358" width="80" height="22" rx="7" fill="#f59e0b" />
+    <svg viewBox="0 0 640 440" className={className} aria-hidden="true">
+      <defs>
+        <linearGradient id={`${id}m`} x1="0" y1="0" x2="0" y2="1">
+          <stop stopColor="#f1f3f9" />
+          <stop offset=".5" stopColor="#b9c1d3" />
+          <stop offset="1" stopColor="#7d879f" />
+        </linearGradient>
+        <linearGradient id={`${id}p`} x1="0" y1="0" x2="1" y2="1">
+          <stop stopColor="#dfe7ff" />
+          <stop offset="1" stopColor="#f7f9ff" />
+        </linearGradient>
+        <filter id={`${id}d`} x="-20%" y="-20%" width="140%" height="160%">
+          <feDropShadow dx="0" dy="18" stdDeviation="16" floodColor="#0c1a66" floodOpacity=".28" />
+        </filter>
+      </defs>
+
+      <g filter={`url(#${id}d)`}>
+        <rect x="62" y="40" width="470" height="306" rx="18" fill="#0c1330" />
+        <path d="M14 346h566v6q0 16-20 16H34q-20 0-20-16z" fill={`url(#${id}m)`} />
+        <path d="M250 346h94q-2 9-12 9h-70q-10 0-12-9z" fill="#8f99b1" />
+      </g>
+      <rect x="73" y="51" width="448" height="284" rx="9" fill="#fff" />
+      <path d="M73 60a9 9 0 0 1 9-9h430a9 9 0 0 1 9 9v163H73z" fill={`url(#${id}p)`} />
+
+      <rect x="94" y="68" width="46" height="9" rx="4.5" fill="#0f1733" />
+      <g fill="#aeb8d3">
+        <rect x="246" y="70" width="28" height="5" rx="2.5" />
+        <rect x="286" y="70" width="28" height="5" rx="2.5" />
+        <rect x="326" y="70" width="28" height="5" rx="2.5" />
+      </g>
+      <rect x="452" y="64" width="48" height="17" rx="8.5" fill="#2b46f0" />
+
+      <rect x="94" y="108" width="176" height="17" rx="8.5" fill="#0f1733" />
+      <rect x="94" y="133" width="128" height="17" rx="8.5" fill="#2b46f0" />
+      <rect x="94" y="164" width="150" height="6" rx="3" fill="#b4bdd6" />
+      <rect x="94" y="177" width="116" height="6" rx="3" fill="#b4bdd6" />
+      <rect x="94" y="195" width="70" height="19" rx="9.5" fill="#0f1733" />
+      <GlossMark x="300" y="86" width="160" height="150" />
+
+      {[94, 234, 374].map((x) => (
+        <g key={x}>
+          <rect x={x} y="242" width="126" height="76" rx="10" fill="#fff" stroke="#dfe4f0" />
+          <rect x={x + 12} y="254" width="20" height="20" rx="6" fill="#e6ebfa" />
+          <circle cx={x + 22} cy="264" r="4" fill="#2b46f0" />
+          <rect x={x + 12} y="284" width="66" height="6" rx="3" fill="#0f1733" />
+          <rect x={x + 12} y="297" width="92" height="5" rx="2.5" fill="#cbd3e6" />
+        </g>
+      ))}
+
+      <g filter={`url(#${id}d)`}>
+        <rect x="482" y="150" width="128" height="256" rx="24" fill="#0c1330" />
+      </g>
+      <rect x="489" y="157" width="114" height="242" rx="18" fill={`url(#${id}p)`} />
+      <rect x="526" y="164" width="40" height="9" rx="4.5" fill="#0c1330" />
+      <rect x="502" y="190" width="76" height="10" rx="5" fill="#0f1733" />
+      <rect x="502" y="206" width="54" height="10" rx="5" fill="#2b46f0" />
+      <rect x="502" y="226" width="80" height="5" rx="2.5" fill="#b4bdd6" />
+      <GlossMark x="506" y="242" width="82" height="76" />
+      <rect x="502" y="332" width="88" height="22" rx="11" fill="#2b46f0" />
+      <rect x="502" y="364" width="88" height="24" rx="8" fill="#fff" />
     </svg>
   );
 }
 
 export function VideoVisual({ className = "" }: { className?: string }) {
+  const id = useId();
   return (
-    <svg viewBox="0 0 600 440" className={`overflow-visible ${className}`} aria-hidden="true">
-      <path d="M-240 810L-20 350C90 120 210 60 330 130s190 60 310-90l240-300" fill="none" stroke="#fbbf24" strokeWidth="56" strokeLinecap="round" opacity=".5" />
-      <path d="M-170 580L-20 400C130 220 250 190 360 240s170 40 280-70l300-300" fill="none" stroke="#f59e0b" strokeWidth="22" strokeLinecap="round" opacity=".3" />
+    <svg viewBox="0 0 640 440" className={className} aria-hidden="true">
+      <defs>
+        <linearGradient id={`${id}v`} x1="0" y1="0" x2=".6" y2="1">
+          <stop stopColor="#7f9bff" />
+          <stop offset=".45" stopColor="#2b46f0" />
+          <stop offset="1" stopColor="#0a1480" />
+        </linearGradient>
+        <linearGradient id={`${id}p`} x1="0" y1="0" x2="1" y2="1">
+          <stop stopColor="#cfdaff" />
+          <stop offset="1" stopColor="#eef2ff" />
+        </linearGradient>
+        <filter id={`${id}d`} x="-30%" y="-20%" width="160%" height="150%">
+          <feDropShadow dx="0" dy="16" stdDeviation="15" floodColor="#0c1a66" floodOpacity=".26" />
+        </filter>
+      </defs>
+
       {[
-        { x: 70, y: 104, fill: "#fff" },
-        { x: 386, y: 104, fill: "#fff" },
-      ].map((p) => (
-        <g key={p.x}>
-          <rect x={p.x} y={p.y} width="144" height="256" rx="22" fill={p.fill} stroke="#c9cee0" />
-          <rect x={p.x + 10} y={p.y + 10} width="124" height="180" rx="14" fill="#dfe3ef" />
-          <circle cx={p.x + 72} cy={p.y + 82} r="24" fill="#8c97bd" />
-          <path d={`M${p.x + 26} ${p.y + 190}c0-62 92-62 92 0z`} fill="#8c97bd" />
-          <rect x={p.x + 16} y={p.y + 206} width="90" height="8" rx="4" fill="#141926" />
-          <rect x={p.x + 16} y={p.y + 224} width="62" height="8" rx="4" fill="#c9cee0" />
+        { x: 72, r: -8, cx: 146 },
+        { x: 420, r: 8, cx: 494 },
+      ].map((c) => (
+        <g key={c.x} transform={`rotate(${c.r} ${c.cx} 230)`}>
+          <rect x={c.x} y="98" width="148" height="262" rx="24" fill="#fff" filter={`url(#${id}d)`} />
+          <rect x={c.x + 9} y="107" width="130" height="188" rx="17" fill={`url(#${id}p)`} />
+          <circle cx={c.cx} cy="178" r="25" fill="#7d93ee" />
+          <path d={`M${c.x + 28} 295c0-64 92-64 92 0z`} fill="#7d93ee" />
+          <rect x={c.x + 17} y="311" width="88" height="8" rx="4" fill="#0f1733" />
+          <rect x={c.x + 17} y="329" width="60" height="7" rx="3.5" fill="#cbd3e6" />
         </g>
       ))}
-      <rect x="206" y="46" width="188" height="354" rx="30" fill="#141926" />
-      <rect x="215" y="55" width="170" height="336" rx="22" fill="#f59e0b" />
-      <path d="M215 268c50-50 100 24 170-40v141a22 22 0 0 1-22 22H237a22 22 0 0 1-22-22z" fill="#d97706" />
-      <rect x="272" y="66" width="56" height="10" rx="5" fill="#141926" />
-      <circle cx="300" cy="208" r="38" fill="#fff" />
-      <path d="M290 190l28 18-28 18z" fill="#f59e0b" stroke="#f59e0b" strokeWidth="4" strokeLinejoin="round" />
-      <rect x="233" y="330" width="92" height="9" rx="4.5" fill="#fff" />
-      <rect x="233" y="348" width="64" height="9" rx="4.5" fill="#fbbf24" />
-      <rect x="233" y="371" width="134" height="5" rx="2.5" fill="#fbbf24" />
-      <rect x="233" y="371" width="58" height="5" rx="2.5" fill="#fff" />
-      <path d="M356 300c-9-7-14-11-14-17 0-9 11-10 14-3 3-7 14-6 14 3 0 6-5 10-14 17z" fill="#fff" />
+
+      <rect x="218" y="24" width="204" height="386" rx="36" fill="#0c1330" filter={`url(#${id}d)`} />
+      <rect x="227" y="33" width="186" height="368" rx="28" fill={`url(#${id}v)`} />
+      <rect x="290" y="44" width="60" height="13" rx="6.5" fill="#0c1330" />
+      <GlossMark x="244" y="78" width="160" height="150" opacity=".9" />
+      <circle cx="320" cy="214" r="35" fill="#fff" />
+      <path d="M311 198l26 16-26 16z" fill="#2b46f0" stroke="#2b46f0" strokeWidth="4" strokeLinejoin="round" />
+      <path d="M387 268c-11-8-17-13-17-20 0-10 13-12 17-3 4-9 17-7 17 3 0 7-6 12-17 20z" fill="#fff" />
+      <path d="M373 288h28a4 4 0 0 1 4 4v15a4 4 0 0 1-4 4h-15l-8 7v-7h-5a4 4 0 0 1-4-4v-15a4 4 0 0 1 4-4z" fill="#fff" />
+      <rect x="244" y="330" width="100" height="10" rx="5" fill="#fff" />
+      <rect x="244" y="349" width="72" height="8" rx="4" fill="#9db0ff" />
+      <rect x="244" y="376" width="152" height="5" rx="2.5" fill="#fff" opacity=".35" />
+      <rect x="244" y="376" width="66" height="5" rx="2.5" fill="#fff" />
     </svg>
   );
 }

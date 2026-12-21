@@ -62,7 +62,7 @@
         {
           "tier": "Creation",
           "title": "Showcase website",
-          "price": "Custom quote",
+          "price": "From €500",
           "description": "A tailor-made professional website that presents your business and makes it easy to get in touch.",
           "features": [
             "Custom design, mobile-friendly",
@@ -74,8 +74,8 @@
         },
         {
           "tier": "Follow-up",
-          "title": "Maintenance & local SEO",
-          "price": "Custom quote",
+          "title": "Maintenance and/or local SEO",
+          "price": "From €50/month",
           "description": "We keep your website up to date and work on your local visibility so customers can find you.",
           "features": [
             "Regular updates and backups",

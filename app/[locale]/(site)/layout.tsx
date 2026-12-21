@@ -7,7 +7,7 @@ export default function SiteLayout({
 }) {
   return (
     <>
-      <Navbar />
+      <Navbar home="ugc" />
       {children}
     </>
   );

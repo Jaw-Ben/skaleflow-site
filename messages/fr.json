@@ -62,7 +62,7 @@
         {
           "tier": "Création",
           "title": "Site vitrine",
-          "price": "Sur devis",
+          "price": "A partir de 500 €",
           "description": "Un site professionnel sur mesure qui présente votre activité et facilite la prise de contact.",
           "features": [
             "Design sur mesure, adapté mobile",
@@ -74,8 +74,8 @@
         },
         {
           "tier": "Suivi",
-          "title": "Maintenance & SEO local",
-          "price": "Sur devis",
+          "title": "Maintenance et/ou SEO local",
+          "price": "A partir de 50 €/mois",
           "description": "On garde votre site à jour et on travaille votre visibilité locale pour que vos clients vous trouvent.",
           "features": [
             "Mises à jour et sauvegardes régulières",

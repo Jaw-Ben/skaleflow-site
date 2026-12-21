@@ -1,4 +1,4 @@
-import { Manrope, Space_Grotesk } from "next/font/google";
+import { Geist } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
 import { pageMetadata } from "@/i18n/metadata";
@@ -6,16 +6,10 @@ import { routing } from "@/i18n/routing";
 import { notFound } from "next/navigation";
 import "./globals.css";
 
-const manrope = Manrope({
+const geist = Geist({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-manrope",
-});
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-space-grotesk",
+  variable: "--font-geist",
 });
 
 // Valeurs par défaut, et celles de la page d'accueil (composant client).
@@ -40,7 +34,7 @@ export default async function RootLayout({
     <html
       lang={locale}
       data-scroll-behavior="smooth"
-      className={`${manrope.variable} ${spaceGrotesk.variable}`}
+      className={geist.variable}
     >
       <body className="antialiased">
         <NextIntlClientProvider messages={messages}>

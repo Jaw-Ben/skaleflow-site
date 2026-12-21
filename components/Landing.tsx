@@ -1,9 +1,10 @@
 "use client";
 
-import { motion, type Variants } from "framer-motion";
+import { motion, MotionConfig, type Variants } from "framer-motion";
 import { useTranslations, useLocale } from "next-intl";
 import Link from "next/link";
-import { VideoVisual, WebVisual } from "@/components/Visuals";
+import PillLink from "@/components/PillLink";
+import { GlossMark, VideoVisual, WebVisual } from "@/components/Visuals";
 
 type Variant = "ugc" | "dev";
 type SectionProps = { variant: Variant };
@@ -17,7 +18,7 @@ const container: Variants = {
 };
 
 const item: Variants = {
-  hidden: { opacity: 0, y: 20 },
+  hidden: { opacity: 0, y: 24 },
   show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
 };
 
@@ -28,23 +29,31 @@ const reveal = {
   viewport: { once: true, amount: 0.15 },
 } as const;
 
-const eyebrow = "text-sm font-bold uppercase tracking-wide";
-const heading = "text-3xl md:text-5xl font-bold leading-[1.12]";
-const button =
-  "inline-block text-center font-bold px-7 py-3.5 rounded-xl border transition-colors";
-const buttonPrimary = `${button} bg-primary border-primary text-text-inverted hover:bg-primary-light hover:border-primary-light`;
-const buttonSecondary = `${button} border-line text-text hover:border-primary`;
+const heading = "text-4xl md:text-6xl font-semibold leading-[1.05]";
+
+function Eyebrow({ children, dark = false }: { children: React.ReactNode; dark?: boolean }) {
+  return (
+    <span
+      className={`inline-flex items-center gap-2.5 text-sm font-medium ${
+        dark ? "text-primary-soft" : "text-primary"
+      }`}
+    >
+      <span className="size-2 rounded-full bg-current" aria-hidden="true" />
+      {children}
+    </span>
+  );
+}
 
 export default function Landing({ variant }: SectionProps) {
   return (
-    <>
+    <MotionConfig reducedMotion="user">
       <Hero variant={variant} />
       <About variant={variant} />
       <Services variant={variant} />
       <Methode variant={variant} />
       <CTA variant={variant} />
       <Footer variant={variant} />
-    </>
+    </MotionConfig>
   );
 }
 
@@ -53,48 +62,43 @@ function Hero({ variant }: SectionProps) {
   const Visual = variant === "dev" ? WebVisual : VideoVisual;
 
   return (
-    <section className="bg-band pt-20">
+    <section className="hero-sky overflow-hidden">
       <motion.div
         variants={container}
         initial="hidden"
         animate="show"
-        className="max-w-6xl mx-auto px-6 py-14 md:py-20 grid lg:grid-cols-2 gap-12 items-center"
+        className="max-w-7xl mx-auto px-6 pt-32 md:pt-40 pb-16 md:pb-24 grid lg:grid-cols-[1.05fr_1fr] gap-12 lg:gap-8 items-center"
       >
         <div>
-          <motion.span variants={item} className={`${eyebrow} block text-accent mb-6`}>
-            {t("badge")}
-          </motion.span>
+          <motion.div variants={item}>
+            <Eyebrow>{t("badge")}</Eyebrow>
+          </motion.div>
 
           <motion.h1
             variants={item}
-            className="text-4xl sm:text-5xl xl:text-6xl font-bold leading-[1.1]"
+            className="mt-6 text-[2.75rem] sm:text-6xl xl:text-[4.6rem] font-semibold leading-[1.02]"
           >
             {t("titleBefore")}{" "}
-            <span className="text-accent">{t("titleHighlight")}</span>
+            <span className="text-primary">{t("titleHighlight")}</span>
           </motion.h1>
 
           <motion.p
             variants={item}
-            className="mt-6 text-lg text-text-muted leading-relaxed max-w-xl"
+            className="mt-7 text-lg md:text-xl text-text-muted leading-relaxed max-w-xl"
           >
             {t("description")}
           </motion.p>
 
           <motion.div variants={item} className="mt-10 flex flex-col sm:flex-row gap-3">
-            <a href="#contact" className={buttonPrimary}>
-              {t("ctaPrimary")}
-            </a>
-            <a href="#services" className={buttonSecondary}>
+            <PillLink href="#contact">{t("ctaPrimary")}</PillLink>
+            <PillLink href="#services" tone="outline" arrow={false} className="justify-center">
               {t("ctaSecondary")}
-            </a>
+            </PillLink>
           </motion.div>
         </div>
 
-        <motion.div
-          variants={item}
-          className="rounded-3xl bg-panel overflow-hidden"
-        >
-          <Visual className="w-full h-auto" />
+        <motion.div variants={item} className="lg:-mr-10">
+          <Visual className="w-full h-auto overflow-visible" />
         </motion.div>
       </motion.div>
     </section>
@@ -103,26 +107,37 @@ function Hero({ variant }: SectionProps) {
 
 function About({ variant }: SectionProps) {
   const t = useTranslations(ns(variant, "about"));
+  const card = "rounded-4xl p-7 md:p-9";
 
   return (
-    <motion.section
-      id="about"
-      {...reveal}
-      className="max-w-6xl mx-auto px-6 py-20 md:py-28 grid lg:grid-cols-2 gap-8 lg:gap-16 items-start"
-    >
+    <motion.section id="about" {...reveal} className="max-w-7xl mx-auto px-6 py-20 md:py-28">
       <motion.div variants={item}>
-        <span className={`${eyebrow} text-accent`}>{t("badge")}</span>
-        <h2 className={`${heading} mt-4`}>{t("title")}</h2>
+        <Eyebrow>{t("badge")}</Eyebrow>
+        <h2 className={`${heading} mt-5 max-w-4xl`}>{t("title")}</h2>
       </motion.div>
 
-      <motion.div variants={item} className="space-y-5 text-lg text-text-muted leading-relaxed">
-          <p className="text-xl font-bold text-text">
-            {t("introBefore")}{" "}
-            <span className="text-accent">{t("introHighlight")}</span>.
-          </p>
-          <p>{t("paragraph1")}</p>
-          <p>{t("paragraph2")}</p>
-      </motion.div>
+      <div className="mt-12 md:mt-16 grid lg:grid-cols-3 gap-5">
+        <motion.p
+          variants={item}
+          className={`${card} glow-blue text-white text-2xl md:text-[1.75rem] font-medium leading-snug tracking-tight lg:min-h-80 flex items-end`}
+        >
+          <span>
+            {t("introBefore")} {t("introHighlight")}.
+          </span>
+        </motion.p>
+        <motion.p
+          variants={item}
+          className={`${card} bg-band text-lg text-text-muted leading-relaxed flex items-end`}
+        >
+          {t("paragraph1")}
+        </motion.p>
+        <motion.p
+          variants={item}
+          className={`${card} bg-band text-lg text-text-muted leading-relaxed flex items-end`}
+        >
+          {t("paragraph2")}
+        </motion.p>
+      </div>
     </motion.section>
   );
 }
@@ -138,30 +153,27 @@ function Methode({ variant }: SectionProps) {
   const steps = t.raw("steps") as Step[];
 
   return (
-    <section id="methode" className="bg-ink text-white">
-      <motion.div
-        {...reveal}
-        className="max-w-6xl mx-auto px-6 py-20 md:py-24 grid lg:grid-cols-2 gap-12 lg:gap-16"
-      >
-        <motion.div variants={item}>
-          <span className={`${eyebrow} text-primary`}>{t("badge")}</span>
-          <h2 className={`${heading} mt-4`}>{t("title")}</h2>
-        </motion.div>
+    <section id="methode" className="px-3 sm:px-5 pt-20 md:pt-28">
+      <div className="max-w-[84rem] mx-auto rounded-[2.5rem] glow-ink text-white">
+        <motion.div {...reveal} className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-24">
+          <motion.div variants={item}>
+            <Eyebrow dark>{t("badge")}</Eyebrow>
+            <h2 className={`${heading} mt-5`}>{t("title")}</h2>
+          </motion.div>
 
-        <ol className="space-y-9">
-          {steps.map((step) => (
-            <motion.li key={step.number} variants={item} className="flex gap-6">
-              <span className="font-display text-2xl font-bold leading-7 text-primary w-9 shrink-0">
-                {step.number}
-              </span>
-              <div>
-                <h3 className="text-xl font-bold leading-7">{step.title}</h3>
-                <p className="mt-2 text-white/70 leading-relaxed">{step.description}</p>
-              </div>
-            </motion.li>
-          ))}
-        </ol>
-      </motion.div>
+          <ol className="mt-12 md:mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10">
+            {steps.map((step) => (
+              <motion.li key={step.number} variants={item} className="border-t border-white/20 pt-6">
+                <span className="text-5xl font-medium tracking-tighter text-primary-soft">
+                  {step.number}
+                </span>
+                <h3 className="mt-6 text-xl font-semibold tracking-tight">{step.title}</h3>
+                <p className="mt-3 text-white/70 leading-relaxed">{step.description}</p>
+              </motion.li>
+            ))}
+          </ol>
+        </motion.div>
+      </div>
     </section>
   );
 }
@@ -183,63 +195,74 @@ function Services({ variant }: SectionProps) {
 
   return (
     <section id="services" className="bg-band">
-      <motion.div {...reveal} className="max-w-6xl mx-auto px-6 py-20 md:py-28">
-        <motion.div variants={item} className="mb-12">
-          <span className={`${eyebrow} text-accent`}>{t("badge")}</span>
-          <h2 className={`${heading} mt-4`}>{t("title")}</h2>
+      <motion.div {...reveal} className="max-w-7xl mx-auto px-6 py-20 md:py-28">
+        <motion.div variants={item} className="mb-12 md:mb-16">
+          <Eyebrow>{t("badge")}</Eyebrow>
+          <h2 className={`${heading} mt-5 max-w-4xl`}>{t("title")}</h2>
           {t.has("intro") && (
-            <p className="mt-5 text-lg text-text-muted leading-relaxed max-w-2xl">{t("intro")}</p>
+            <p className="mt-6 text-lg text-text-muted leading-relaxed max-w-2xl">{t("intro")}</p>
           )}
         </motion.div>
 
         <div
-          className={`grid items-stretch gap-6 ${
-            compact ? "sm:grid-cols-2 lg:grid-cols-4 lg:gap-5" : "md:grid-cols-2"
+          className={`grid items-stretch gap-5 ${
+            compact ? "sm:grid-cols-2 xl:grid-cols-4" : "md:grid-cols-2"
           }`}
         >
           {offers.map((offer, i) => {
             const highlighted = i === 1;
+            const muted = highlighted ? "text-white/85" : "text-text-muted";
 
             return (
               <motion.div
                 key={offer.title}
                 variants={item}
-                className={`relative rounded-2xl ${compact ? "p-6" : "p-7 md:p-9"} flex flex-col bg-surface border-2 ${
-                  highlighted ? "border-primary" : "border-line"
+                className={`rounded-4xl ${compact ? "p-6" : "p-7 md:p-10"} flex flex-col ${
+                  highlighted
+                    ? "glow-blue text-white shadow-[0_30px_60px_-25px_rgb(43_70_240/0.7)]"
+                    : "bg-surface border border-line"
                 }`}
               >
-                {highlighted && (
-                  <span className="absolute -top-3.5 left-6 bg-primary text-text-inverted text-xs font-bold px-3 py-1.5 rounded-lg">
-                    {t("recommendedBadge")}
+                <div className="flex flex-wrap items-center justify-between gap-2 min-h-7">
+                  <span className={`text-sm font-medium ${highlighted ? "text-white" : "text-primary"}`}>
+                    {offer.tier}
                   </span>
-                )}
+                  {highlighted && (
+                    <span className="rounded-full bg-white px-3 py-1 text-xs font-semibold text-primary">
+                      {t("recommendedBadge")}
+                    </span>
+                  )}
+                </div>
 
-                <span className="text-sm font-bold text-accent mb-2">{offer.tier}</span>
-                <h3 className="text-2xl font-bold">{offer.title}</h3>
+                <h3 className="mt-3 text-2xl font-semibold tracking-tight">{offer.title}</h3>
                 {offer.description && (
-                  <p className="mt-3 text-text-muted leading-relaxed">{offer.description}</p>
+                  <p className={`mt-3 leading-relaxed ${muted}`}>{offer.description}</p>
                 )}
-                <p className="mt-6 font-display text-2xl md:text-3xl font-bold tracking-tight">
+                <p className="mt-7 text-4xl md:text-[2.75rem] leading-none font-semibold tracking-tighter">
                   {offer.price}
                   {offer.period && (
-                    <span className="block mt-1 font-sans text-sm font-medium tracking-normal text-text-muted">
+                    <span className={`block mt-2.5 text-sm font-normal tracking-normal ${muted}`}>
                       {offer.period}
                     </span>
                   )}
                 </p>
 
-                <ul className="mt-6 space-y-3 mb-9 flex-1">
+                <ul
+                  className={`mt-7 pt-7 border-t space-y-3.5 mb-9 flex-1 ${
+                    highlighted ? "border-white/25" : "border-line"
+                  }`}
+                >
                   {offer.features.map((feature) => (
                     <li key={feature} className="flex items-start gap-3">
-                      <span className="text-accent font-bold" aria-hidden="true">✓</span>
+                      <CheckIcon className={highlighted ? "text-white" : "text-primary"} />
                       <span>{feature}</span>
                     </li>
                   ))}
                 </ul>
 
-                <a href="#contact" className={highlighted ? buttonPrimary : buttonSecondary}>
+                <PillLink href="#contact" tone={highlighted ? "white" : "outline"}>
                   {offer.cta}
-                </a>
+                </PillLink>
               </motion.div>
             );
           })}
@@ -249,34 +272,47 @@ function Services({ variant }: SectionProps) {
   );
 }
 
+function CheckIcon({ className = "" }: { className?: string }) {
+  return (
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className={`mt-0.5 shrink-0 ${className}`}>
+      <path d="M4 9.5l3.5 3.5L14 5.5" />
+    </svg>
+  );
+}
+
 function CTA({ variant }: SectionProps) {
   const t = useTranslations(ns(variant, "cta"));
 
   return (
-    <section id="contact" className="bg-band">
-      <motion.div
-        {...reveal}
-        className="max-w-6xl mx-auto px-6 py-20 md:py-28 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center"
-      >
-        <motion.h2 variants={item} className="text-4xl md:text-6xl font-bold leading-[1.1]">
-          {t("title")}
-        </motion.h2>
-
-        <motion.div
-          variants={item}
-          className="rounded-3xl bg-surface border border-line p-7 md:p-10"
-        >
-          <p className="text-lg text-text-muted leading-relaxed mb-8">{t("description")}</p>
-          <a
-            href="https://calendly.com/jawed-bensaih-skaleflow/entretien-de-decouverte"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={`${buttonPrimary} w-full text-lg`}
+    <section id="contact" className="px-3 sm:px-5 py-5">
+      <div className="relative max-w-[84rem] mx-auto rounded-[2.5rem] glow-blue text-white overflow-hidden">
+        <GlossMark className="absolute hidden md:block -right-6 -bottom-10 w-[38%] max-w-md h-auto" />
+        <motion.div {...reveal} className="relative max-w-7xl mx-auto px-6 md:px-12 py-20 md:py-28">
+          <motion.h2
+            variants={item}
+            className="text-5xl md:text-7xl font-semibold leading-[1.02] md:max-w-[62%]"
           >
-            {t("button")}
-          </a>
+            {t("title")}
+          </motion.h2>
+          <motion.p
+            variants={item}
+            className="mt-6 text-lg md:text-xl text-white/85 leading-relaxed max-w-lg"
+          >
+            {t("description")}
+          </motion.p>
+          <motion.div variants={item} className="mt-10">
+            <PillLink
+              tone="white"
+              href="https://calendly.com/jawed-bensaih-skaleflow/entretien-de-decouverte"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-lg"
+            >
+              {t("button")}
+            </PillLink>
+          </motion.div>
         </motion.div>
-      </motion.div>
+      </div>
     </section>
   );
 }
@@ -288,8 +324,8 @@ function Footer({ variant }: SectionProps) {
   const link = "hover:text-primary transition-colors";
 
   return (
-    <footer className="bg-ink py-10">
-      <div className="max-w-6xl mx-auto px-6 flex flex-col lg:flex-row justify-between items-center gap-4 text-sm text-white/75">
+    <footer className="bg-bg py-8">
+      <div className="max-w-7xl mx-auto px-6 flex flex-col lg:flex-row justify-between items-center gap-4 text-sm text-text-muted">
         <span>
           © {new Date().getFullYear()} SkaleFlow. {t("rights")}
         </span>
