@@ -1,9 +1,12 @@
 "use client";
 
-import { motion, MotionConfig, type Variants } from "framer-motion";
+import { motion, MotionConfig } from "framer-motion";
 import { useTranslations, useLocale } from "next-intl";
 import Link from "next/link";
-import PillLink from "@/components/PillLink";
+import { container, item, reveal } from "@/components/motion";
+import PillLink, { ArrowIcon } from "@/components/PillLink";
+import { PROJECTS } from "@/components/portfolio/projects";
+import ProjectShot from "@/components/portfolio/ProjectShot";
 import { GlossMark, VideoVisual, WebVisual } from "@/components/Visuals";
 
 type Variant = "ugc" | "dev";
@@ -12,26 +15,9 @@ type SectionProps = { variant: Variant };
 const ns = (variant: Variant, section: string) =>
   variant === "dev" ? `devpage.${section}` : section;
 
-const container: Variants = {
-  hidden: { opacity: 0 },
-  show: { opacity: 1, transition: { staggerChildren: 0.12 } },
-};
-
-const item: Variants = {
-  hidden: { opacity: 0, y: 24 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" } },
-};
-
-const reveal = {
-  variants: container,
-  initial: "hidden",
-  whileInView: "show",
-  viewport: { once: true, amount: 0.15 },
-} as const;
-
 const heading = "text-4xl md:text-6xl font-semibold leading-[1.05]";
 
-function Eyebrow({ children, dark = false }: { children: React.ReactNode; dark?: boolean }) {
+export function Eyebrow({ children, dark = false }: { children: React.ReactNode; dark?: boolean }) {
   return (
     <span
       className={`inline-flex items-center gap-2.5 text-sm font-medium ${
@@ -50,8 +36,9 @@ export default function Landing({ variant }: SectionProps) {
       <Hero variant={variant} />
       <About variant={variant} />
       <Services variant={variant} />
+      {variant === "dev" && <Work />}
       <Methode variant={variant} />
-      <CTA variant={variant} />
+      <CTA namespace={ns(variant, "cta")} />
       <Footer variant={variant} />
     </MotionConfig>
   );
@@ -137,6 +124,48 @@ function About({ variant }: SectionProps) {
         >
           {t("paragraph2")}
         </motion.p>
+      </div>
+    </motion.section>
+  );
+}
+
+/** Aperçu du portfolio, sur la page Développement Web. */
+function Work() {
+  const t = useTranslations("portfolio");
+  const locale = useLocale();
+
+  return (
+    <motion.section id="portfolio" {...reveal} className="max-w-7xl mx-auto px-6 pt-20 md:pt-28">
+      <motion.div variants={item} className="flex flex-wrap items-end justify-between gap-8">
+        <div className="max-w-3xl">
+          <Eyebrow>{t("badge")}</Eyebrow>
+          <h2 className={`${heading} mt-5`}>{t("title")}</h2>
+          <p className="mt-6 text-lg text-text-muted leading-relaxed">{t("intro")}</p>
+        </div>
+        <PillLink href={`/${locale}/portfolio`} tone="outline">
+          {t("all")}
+        </PillLink>
+      </motion.div>
+
+      <div className="mt-12 md:mt-16 grid md:grid-cols-2 gap-x-5 gap-y-10">
+        {PROJECTS.map(({ slug, tint }) => (
+          <motion.div key={slug} variants={item}>
+            <Link href={`/${locale}/portfolio/${slug}`} className="group block">
+              <ProjectShot slug={slug} tint={tint} sizes="(min-width: 768px) 560px, 90vw" />
+              <div className="mt-5 flex items-center justify-between gap-4">
+                <div>
+                  <h3 className="text-2xl font-semibold tracking-tight">{t(`projects.${slug}.sector`)}</h3>
+                  <p className="mt-1 text-text-muted">
+                    {t(`projects.${slug}.short`)} · {t("demoLabel")}
+                  </p>
+                </div>
+                <span className="grid size-12 shrink-0 place-items-center rounded-full bg-panel text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+                  <ArrowIcon />
+                </span>
+              </div>
+            </Link>
+          </motion.div>
+        ))}
       </div>
     </motion.section>
   );
@@ -272,7 +301,7 @@ function Services({ variant }: SectionProps) {
   );
 }
 
-function CheckIcon({ className = "" }: { className?: string }) {
+export function CheckIcon({ className = "" }: { className?: string }) {
   return (
     <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className={`mt-0.5 shrink-0 ${className}`}>
       <path d="M4 9.5l3.5 3.5L14 5.5" />
@@ -280,8 +309,8 @@ function CheckIcon({ className = "" }: { className?: string }) {
   );
 }
 
-function CTA({ variant }: SectionProps) {
-  const t = useTranslations(ns(variant, "cta"));
+export function CTA({ namespace }: { namespace: string }) {
+  const t = useTranslations(namespace);
 
   return (
     <section id="contact" className="px-3 sm:px-5 py-5">
@@ -317,9 +346,10 @@ function CTA({ variant }: SectionProps) {
   );
 }
 
-function Footer({ variant }: SectionProps) {
+export function Footer({ variant }: SectionProps) {
   const t = useTranslations("footer");
   const tStart = useTranslations("start");
+  const tNav = useTranslations("nav");
   const locale = useLocale();
   const link = "hover:text-primary transition-colors";
 
@@ -336,6 +366,9 @@ function Footer({ variant }: SectionProps) {
               {tStart("back")}
             </Link>
           )}
+          <Link href={`/${locale}/portfolio`} className={link}>
+            {tNav("portfolio")}
+          </Link>
           <Link href={`/${locale}/privacy`} className={link}>
             {t("privacyLink")}
           </Link>

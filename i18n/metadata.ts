@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 
-type PageKey = "home" | "ugc" | "dev" | "privacy" | "legal";
+type PageKey = "home" | "ugc" | "dev" | "portfolio" | "privacy" | "legal";
 
 /** Titre et description d'une page, lus dans la section "meta" de messages/*.json. */
 export async function pageMetadata(page: PageKey): Promise<Metadata> {

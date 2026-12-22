@@ -1,5 +1,430 @@
 {
+  "portfolio": {
+    "badge": "Portfolio",
+    "title": "Des créations qui parlent d'elles-mêmes",
+    "intro": "Quatre sites de démonstration, à ouvrir et à essayer. Les marques sont fictives, les fonctions sont bien réelles.",
+    "demoLabel": "Démonstration",
+    "featuresLabel": "Fonctions développées",
+    "open": "Ouvrir la démo",
+    "all": "Voir le portfolio",
+    "desktopAlt": "Capture sur ordinateur du site de démonstration {name}",
+    "mobileAlt": "Capture sur mobile du site de démonstration {name}",
+    "projects": {
+      "restaurant": {
+        "name": "Brindille",
+        "sector": "Restaurant",
+        "short": "Menu et réservations",
+        "description": "Un site élégant où les photos donnent faim, avec la carte et la réservation à portée de main.",
+        "features": [
+          "Carte en photos, avec filtre végétarien",
+          "Réservation : couverts, jour et heure",
+          "Confirmation immédiate à l'écran"
+        ]
+      },
+      "salon": {
+        "name": "Mèche",
+        "sector": "Salon de coiffure",
+        "short": "Prestations et rendez-vous",
+        "description": "Une ambiance de barbier et une prise de rendez-vous en trois gestes, avec le prix et la durée toujours visibles.",
+        "features": [
+          "Choix de plusieurs prestations",
+          "Total du prix et de la durée en direct",
+          "Choix du jour et du créneau"
+        ]
+      },
+      "boutique": {
+        "name": "Sauge",
+        "sector": "Boutique en ligne",
+        "short": "Catalogue et panier",
+        "description": "Une boutique claire qui met les produits en avant, avec un parcours d'achat court et un panier toujours à portée.",
+        "features": [
+          "Catalogue filtrable par catégorie",
+          "Panier avec quantités et total",
+          "Étape de paiement simulée"
+        ]
+      },
+      "garage": {
+        "name": "Bielle",
+        "sector": "Garage automobile",
+        "short": "Services et demandes de devis",
+        "description": "Un site direct et rassurant : les prestations d'abord, puis une estimation claire avant même de demander un devis.",
+        "features": [
+          "Estimation selon le véhicule et les travaux",
+          "Sélection de plusieurs interventions",
+          "Formulaire de demande de devis"
+        ]
+      }
+    },
+    "cta": {
+      "title": "Parlons de votre projet",
+      "description": "Un premier échange gratuit et sans engagement.",
+      "button": "Réserver un appel"
+    }
+  },
+  "demos": {
+    "bar": {
+      "back": "Portfolio",
+      "note": "Site de démonstration : marque fictive, aucune donnée envoyée.",
+      "want": "Je veux un site comme ça"
+    },
+    "form": {
+      "name": "Votre nom",
+      "demo": "Démonstration : rien n'a été envoyé ni enregistré.",
+      "reset": "Recommencer"
+    },
+    "restaurant": {
+      "navMenu": "La carte",
+      "navBook": "Réserver",
+      "title": "La saison <gold>se met à table</gold>",
+      "intro": "Une cuisine fine et généreuse, dressée avec soin, dans une salle où l'on prend le temps.",
+      "book": "Réserver une table",
+      "seeMenu": "Voir la carte",
+      "menuTitle": "La carte du moment",
+      "veg": "Végétarien uniquement",
+      "vegTag": "végétarien",
+      "tabs": [
+        {
+          "name": "Entrées",
+          "items": [
+            {
+              "name": "Langoustine et ravioles",
+              "desc": "Crème de crustacés, tomate cerise",
+              "price": 19,
+              "veg": false,
+              "photo": "langoustines"
+            },
+            {
+              "name": "Galette croustillante",
+              "desc": "Saumon fumé, câpres, crème aux herbes",
+              "price": 15,
+              "veg": false,
+              "photo": "galette"
+            },
+            {
+              "name": "Moules au jus vert",
+              "desc": "Herbes fraîches, petits légumes",
+              "price": 14,
+              "veg": false,
+              "photo": "moules"
+            },
+            {
+              "name": "Farfalle tièdes",
+              "desc": "Olives, roquette, fromage frais",
+              "price": 13,
+              "veg": true,
+              "photo": "farfalle"
+            }
+          ]
+        },
+        {
+          "name": "Plats",
+          "items": [
+            {
+              "name": "Filet de bœuf",
+              "desc": "Asperges vertes, tomate rôtie, jus corsé",
+              "price": 32,
+              "veg": false,
+              "photo": "boeuf"
+            },
+            {
+              "name": "Canard rosé",
+              "desc": "Légumes croquants, jus réduit",
+              "price": 28,
+              "veg": false,
+              "photo": "canard"
+            },
+            {
+              "name": "Saumon rôti",
+              "desc": "Épinards, dés de légumes, sauce brune",
+              "price": 26,
+              "veg": false,
+              "photo": "saumon"
+            },
+            {
+              "name": "Farfalle au pistou",
+              "desc": "Tomates cerises, jeunes pousses",
+              "price": 21,
+              "veg": true,
+              "photo": "pistou"
+            }
+          ]
+        },
+        {
+          "name": "Desserts",
+          "items": [
+            {
+              "name": "Gâteau au fromage frais",
+              "desc": "Fruits rouges, filet de chocolat",
+              "price": 11,
+              "veg": true,
+              "photo": "fromage"
+            },
+            {
+              "name": "Biscuit tout chocolat",
+              "desc": "Copeaux de chocolat, orange",
+              "price": 11,
+              "veg": true,
+              "photo": "chocolat"
+            },
+            {
+              "name": "Gâteau aux noix",
+              "desc": "Crème légère, sauce chocolat",
+              "price": 10,
+              "veg": true,
+              "photo": "noix"
+            },
+            {
+              "name": "Assiette du pâtissier",
+              "desc": "Trois bouchées selon l'humeur",
+              "price": 14,
+              "veg": true,
+              "photo": "assiette"
+            }
+          ]
+        }
+      ],
+      "bookTitle": "Une table vous attend",
+      "guests": "Couverts",
+      "less": "Un couvert de moins",
+      "more": "Un couvert de plus",
+      "day": "Jour",
+      "days": [
+        "Mercredi",
+        "Jeudi",
+        "Vendredi",
+        "Samedi",
+        "Dimanche"
+      ],
+      "time": "Heure",
+      "submit": "Confirmer la table",
+      "done": "C'est noté, {name}",
+      "doneText": "Une table pour {guests}, {day} à {time}.",
+      "hours": "Du mercredi au dimanche, midi et soir",
+      "all": "Tout",
+      "heroAlt": "Langoustine et ravioles dans une assiette blanche texturée"
+    },
+    "salon": {
+      "navServices": "Prestations",
+      "navBook": "Rendez-vous",
+      "title": "Bien plus <gold>qu'une coupe</gold>",
+      "intro": "Coupe, barbe et rasage à l'ancienne, dans un fauteuil où l'on prend enfin le temps de s'asseoir.",
+      "book": "Prendre rendez-vous",
+      "servicesTitle": "Composez votre rendez-vous",
+      "hint": "Choisissez une ou plusieurs prestations.",
+      "services": [
+        {
+          "name": "Coupe aux ciseaux",
+          "desc": "Lavage, coupe, coiffage",
+          "min": 30,
+          "price": 28,
+          "photo": "coupe"
+        },
+        {
+          "name": "Dégradé",
+          "desc": "Tondeuse et finitions nettes",
+          "min": 45,
+          "price": 32,
+          "photo": "degrade"
+        },
+        {
+          "name": "Taille de barbe",
+          "desc": "Forme, longueur, contours",
+          "min": 20,
+          "price": 20,
+          "photo": "barbe"
+        },
+        {
+          "name": "Rasage à l'ancienne",
+          "desc": "Serviette chaude et coupe-chou",
+          "min": 30,
+          "price": 30,
+          "photo": "rasage"
+        },
+        {
+          "name": "Contours",
+          "desc": "Nuque et tempes, entre deux coupes",
+          "min": 15,
+          "price": 12,
+          "photo": "contours"
+        },
+        {
+          "name": "Soin de la barbe",
+          "desc": "Mousse au blaireau, huile, brossage",
+          "min": 15,
+          "price": 15,
+          "photo": "soin"
+        }
+      ],
+      "empty": "Aucune prestation choisie",
+      "day": "Jour",
+      "days": [
+        "Mar.",
+        "Mer.",
+        "Jeu.",
+        "Ven.",
+        "Sam."
+      ],
+      "time": "Créneau",
+      "submit": "Valider le rendez-vous",
+      "done": "À très vite, {name}",
+      "doneText": "{day} à {time}, durée prévue : {duration}.",
+      "see": "Voir les prestations",
+      "heroAlt": "Un barbier coupe les cheveux d'un client installé dans un fauteuil",
+      "chairAlt": "Fauteuil de barbier devant un plan de travail en marbre",
+      "bookTitle": "Votre rendez-vous"
+    },
+    "boutique": {
+      "navShop": "Boutique",
+      "cart": "Panier",
+      "title": "Le quotidien, <green>en mieux choisi</green>",
+      "intro": "Quelques objets high-tech et accessoires de mode, sélectionnés pour durer.",
+      "see": "Voir la sélection",
+      "shopTitle": "La sélection",
+      "all": "Tout",
+      "categories": {
+        "tech": "High-tech",
+        "mode": "Mode"
+      },
+      "products": [
+        {
+          "name": "Casque Studio",
+          "desc": "Sans fil, coussinets souples",
+          "price": 129,
+          "category": "tech",
+          "photo": "casque"
+        },
+        {
+          "name": "Écouteurs Duo",
+          "desc": "Avec boîtier de charge",
+          "price": 79,
+          "category": "tech",
+          "photo": "ecouteurs"
+        },
+        {
+          "name": "Montre Orbite",
+          "desc": "Connectée, bracelet noir",
+          "price": 149,
+          "category": "tech",
+          "photo": "connectee"
+        },
+        {
+          "name": "Appareil Balade",
+          "desc": "Hybride, finition cuir brun",
+          "price": 420,
+          "category": "tech",
+          "photo": "appareil"
+        },
+        {
+          "name": "Baskets Sauge",
+          "desc": "Montantes, toile verte",
+          "price": 75,
+          "category": "mode",
+          "photo": "baskets"
+        },
+        {
+          "name": "Pochette Jardin",
+          "desc": "Motif floral, chaîne fine",
+          "price": 59,
+          "category": "mode",
+          "photo": "pochette"
+        },
+        {
+          "name": "Lunettes Ombre",
+          "desc": "Verres fumés, monture noire",
+          "price": 45,
+          "category": "mode",
+          "photo": "lunettes"
+        },
+        {
+          "name": "Montre Claire",
+          "desc": "Cadran blanc, bracelet acier",
+          "price": 95,
+          "category": "mode",
+          "photo": "montre"
+        }
+      ],
+      "add": "Ajouter",
+      "added": "Ajouter encore",
+      "emptyCart": "Votre panier est vide.",
+      "close": "Fermer le panier",
+      "less": "Retirer un exemplaire : {name}",
+      "more": "Ajouter un exemplaire : {name}",
+      "total": "Total",
+      "pay": "Passer au paiement",
+      "done": "Commande simulée",
+      "doneText": "Ici, le client paierait par carte puis recevrait sa confirmation. Aucun paiement n'a eu lieu.",
+      "heroAlt": "Baskets vert sauge posées sur un jean",
+      "featuredTitle": "De quoi ressortir faire des photos",
+      "addToCart": "Ajouter au panier"
+    },
+    "garage": {
+      "navServices": "Services",
+      "navQuote": "Devis",
+      "title": "Votre voiture entre de <gold>bonnes mains</gold>",
+      "intro": "Entretien, freins, pneus et diagnostic. On vous explique la panne, puis on répare.",
+      "quote": "Estimer mes travaux",
+      "servicesTitle": "De quoi a-t-elle besoin ?",
+      "hint": "Sélectionnez les interventions, l'estimation se met à jour.",
+      "services": [
+        {
+          "name": "Vidange et filtres",
+          "desc": "Huile, filtre à huile, niveaux",
+          "price": 89,
+          "photo": "vidange"
+        },
+        {
+          "name": "Plaquettes de frein",
+          "desc": "Train avant, contrôle des disques",
+          "price": 139,
+          "photo": "freins"
+        },
+        {
+          "name": "Quatre pneus",
+          "desc": "Montage et équilibrage",
+          "price": 320,
+          "photo": "pneus"
+        },
+        {
+          "name": "Diagnostic électronique",
+          "desc": "Lecture des défauts et rapport",
+          "price": 59,
+          "photo": "diagnostic"
+        },
+        {
+          "name": "Climatisation",
+          "desc": "Recharge et test d'étanchéité",
+          "price": 95,
+          "photo": "clim"
+        },
+        {
+          "name": "Batterie",
+          "desc": "Remplacement et recyclage",
+          "price": 129,
+          "photo": "batterie"
+        }
+      ],
+      "vehicle": "Votre véhicule",
+      "sizes": [
+        "Citadine",
+        "Berline",
+        "SUV ou utilitaire"
+      ],
+      "estimate": "Estimation",
+      "none": "Choisissez au moins une intervention",
+      "around": "Montant indicatif, pour l'exemple.",
+      "model": "Marque et modèle",
+      "message": "Un bruit, un voyant ? Dites-nous",
+      "submit": "Demander le devis",
+      "done": "Demande prête, {name}",
+      "doneText": "Le garage recevrait votre demande pour {model}, avec une estimation de {amount}.",
+      "heroAlt": "Un mécanicien verse de l'huile dans le moteur d'une voiture"
+    }
+  },
   "meta": {
+    "portfolio": {
+      "title": "Portfolio : exemples de sites web | SkaleFlow",
+      "description": "Quatre sites de démonstration à essayer : restaurant, salon de coiffure, boutique en ligne et garage. Conçus et développés par SkaleFlow."
+    },
     "home": {
       "title": "SkaleFlow — Vidéos UGC et développement web",
       "description": "Production de vidéos UGC pour Meta et TikTok, et création de sites web professionnels sur mesure."
@@ -234,12 +659,13 @@
     "legalLink": "Mentions légales"
   },
   "nav": {
-  "services": "Services",
-  "methode": "Méthode",
-  "contact": "Contact",
-  "cta": "Réserver un appel"
+    "portfolio": "Portfolio",
+    "services": "Services",
+    "methode": "Méthode",
+    "contact": "Contact",
+    "cta": "Réserver un appel"
   },
-    "privacy": {
+  "privacy": {
     "title": "Politique de confidentialité",
     "lastUpdated": "Dernière mise à jour",
     "intro": "SkaleFlow attache une grande importance à la protection de vos données personnelles. Cette page explique quelles données nous collectons via skaleflow.co, pourquoi, et comment vous pouvez exercer vos droits.",
@@ -286,7 +712,7 @@
       }
     ]
   },
-    "legal": {
+  "legal": {
     "title": "Mentions légales",
     "sections": [
       {

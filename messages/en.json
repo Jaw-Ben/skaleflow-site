@@ -1,5 +1,430 @@
 {
+  "portfolio": {
+    "badge": "Portfolio",
+    "title": "Work that speaks for itself",
+    "intro": "Four demo websites to open and try out. The brands are fictional, the features really work.",
+    "demoLabel": "Demo",
+    "featuresLabel": "Features built",
+    "open": "Open the demo",
+    "all": "See the portfolio",
+    "desktopAlt": "Desktop screenshot of the {name} demo website",
+    "mobileAlt": "Mobile screenshot of the {name} demo website",
+    "projects": {
+      "restaurant": {
+        "name": "Brindille",
+        "sector": "Restaurant",
+        "short": "Menu and bookings",
+        "description": "An elegant website where the photos make people hungry, with the menu and booking always at hand.",
+        "features": [
+          "Photo menu with a vegetarian filter",
+          "Booking: guests, day and time",
+          "Instant on-screen confirmation"
+        ]
+      },
+      "salon": {
+        "name": "Mèche",
+        "sector": "Hair salon",
+        "short": "Services and appointments",
+        "description": "A barbershop mood and a three-step appointment flow, with price and duration always visible.",
+        "features": [
+          "Selection of several services",
+          "Live total of price and duration",
+          "Day and time slot picker"
+        ]
+      },
+      "boutique": {
+        "name": "Sauge",
+        "sector": "Online store",
+        "short": "Catalogue and cart",
+        "description": "A bright store that puts the products first, with a short buying journey and a cart always within reach.",
+        "features": [
+          "Catalogue filtered by category",
+          "Cart with quantities and total",
+          "Simulated payment step"
+        ]
+      },
+      "garage": {
+        "name": "Bielle",
+        "sector": "Car repair shop",
+        "short": "Services and quote requests",
+        "description": "A direct, reassuring website: services first, then a clear estimate before even requesting a quote.",
+        "features": [
+          "Estimate based on vehicle and work",
+          "Selection of several jobs",
+          "Quote request form"
+        ]
+      }
+    },
+    "cta": {
+      "title": "Let's talk about your project",
+      "description": "A first call, free and with no commitment.",
+      "button": "Book a call"
+    }
+  },
+  "demos": {
+    "bar": {
+      "back": "Portfolio",
+      "note": "Demo website: fictional brand, no data is sent.",
+      "want": "I want a site like this"
+    },
+    "form": {
+      "name": "Your name",
+      "demo": "Demo: nothing was sent or saved.",
+      "reset": "Start over"
+    },
+    "restaurant": {
+      "navMenu": "Menu",
+      "navBook": "Book",
+      "title": "The season <gold>comes to the table</gold>",
+      "intro": "Refined, generous cooking, plated with care, in a dining room where nobody rushes you.",
+      "book": "Book a table",
+      "seeMenu": "See the menu",
+      "menuTitle": "What's on right now",
+      "veg": "Vegetarian only",
+      "vegTag": "vegetarian",
+      "tabs": [
+        {
+          "name": "Starters",
+          "items": [
+            {
+              "name": "Langoustine and ravioli",
+              "desc": "Shellfish cream, cherry tomato",
+              "price": 19,
+              "veg": false,
+              "photo": "langoustines"
+            },
+            {
+              "name": "Crispy potato cake",
+              "desc": "Smoked salmon, capers, herb cream",
+              "price": 15,
+              "veg": false,
+              "photo": "galette"
+            },
+            {
+              "name": "Mussels in green broth",
+              "desc": "Fresh herbs, baby vegetables",
+              "price": 14,
+              "veg": false,
+              "photo": "moules"
+            },
+            {
+              "name": "Warm farfalle",
+              "desc": "Olives, rocket, fresh cheese",
+              "price": 13,
+              "veg": true,
+              "photo": "farfalle"
+            }
+          ]
+        },
+        {
+          "name": "Mains",
+          "items": [
+            {
+              "name": "Beef fillet",
+              "desc": "Green asparagus, roast tomato, rich jus",
+              "price": 32,
+              "veg": false,
+              "photo": "boeuf"
+            },
+            {
+              "name": "Pink roast duck",
+              "desc": "Crunchy vegetables, reduced jus",
+              "price": 28,
+              "veg": false,
+              "photo": "canard"
+            },
+            {
+              "name": "Roast salmon",
+              "desc": "Spinach, diced vegetables, brown sauce",
+              "price": 26,
+              "veg": false,
+              "photo": "saumon"
+            },
+            {
+              "name": "Farfalle with pesto",
+              "desc": "Cherry tomatoes, young leaves",
+              "price": 21,
+              "veg": true,
+              "photo": "pistou"
+            }
+          ]
+        },
+        {
+          "name": "Desserts",
+          "items": [
+            {
+              "name": "Cheesecake",
+              "desc": "Red berries, chocolate drizzle",
+              "price": 11,
+              "veg": true,
+              "photo": "fromage"
+            },
+            {
+              "name": "All-chocolate slice",
+              "desc": "Chocolate shavings, orange",
+              "price": 11,
+              "veg": true,
+              "photo": "chocolat"
+            },
+            {
+              "name": "Walnut cake",
+              "desc": "Light cream, chocolate sauce",
+              "price": 10,
+              "veg": true,
+              "photo": "noix"
+            },
+            {
+              "name": "Pastry chef's plate",
+              "desc": "Three bites, depending on the mood",
+              "price": 14,
+              "veg": true,
+              "photo": "assiette"
+            }
+          ]
+        }
+      ],
+      "bookTitle": "A table is waiting for you",
+      "guests": "Guests",
+      "less": "One guest fewer",
+      "more": "One guest more",
+      "day": "Day",
+      "days": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "time": "Time",
+      "submit": "Confirm the table",
+      "done": "All set, {name}",
+      "doneText": "A table for {guests}, {day} at {time}.",
+      "hours": "Wednesday to Sunday, lunch and dinner",
+      "all": "All",
+      "heroAlt": "Langoustine and ravioli in a textured white plate"
+    },
+    "salon": {
+      "navServices": "Services",
+      "navBook": "Book",
+      "title": "Much more <gold>than a haircut</gold>",
+      "intro": "Cuts, beards and traditional shaves, in a chair where you finally get to sit back.",
+      "book": "Book an appointment",
+      "servicesTitle": "Build your appointment",
+      "hint": "Pick one or more services.",
+      "services": [
+        {
+          "name": "Scissor cut",
+          "desc": "Wash, cut, styling",
+          "min": 30,
+          "price": 28,
+          "photo": "coupe"
+        },
+        {
+          "name": "Fade",
+          "desc": "Clippers and clean finish",
+          "min": 45,
+          "price": 32,
+          "photo": "degrade"
+        },
+        {
+          "name": "Beard trim",
+          "desc": "Shape, length, outline",
+          "min": 20,
+          "price": 20,
+          "photo": "barbe"
+        },
+        {
+          "name": "Traditional shave",
+          "desc": "Hot towel and straight razor",
+          "min": 30,
+          "price": 30,
+          "photo": "rasage"
+        },
+        {
+          "name": "Line-up",
+          "desc": "Neck and temples, between two cuts",
+          "min": 15,
+          "price": 12,
+          "photo": "contours"
+        },
+        {
+          "name": "Beard care",
+          "desc": "Brushed lather, oil, combing",
+          "min": 15,
+          "price": 15,
+          "photo": "soin"
+        }
+      ],
+      "empty": "No service selected",
+      "day": "Day",
+      "days": [
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat"
+      ],
+      "time": "Time slot",
+      "submit": "Confirm the appointment",
+      "done": "See you soon, {name}",
+      "doneText": "{day} at {time}, planned duration: {duration}.",
+      "see": "See the services",
+      "heroAlt": "A barber cutting the hair of a client sitting in a chair",
+      "chairAlt": "Barber chair in front of a marble counter",
+      "bookTitle": "Your appointment"
+    },
+    "boutique": {
+      "navShop": "Shop",
+      "cart": "Cart",
+      "title": "Everyday things, <green>better chosen</green>",
+      "intro": "A few tech objects and fashion accessories, selected to last.",
+      "see": "See the selection",
+      "shopTitle": "The selection",
+      "all": "All",
+      "categories": {
+        "tech": "Tech",
+        "mode": "Fashion"
+      },
+      "products": [
+        {
+          "name": "Studio headphones",
+          "desc": "Wireless, soft ear cushions",
+          "price": 129,
+          "category": "tech",
+          "photo": "casque"
+        },
+        {
+          "name": "Duo earbuds",
+          "desc": "With charging case",
+          "price": 79,
+          "category": "tech",
+          "photo": "ecouteurs"
+        },
+        {
+          "name": "Orbit watch",
+          "desc": "Smartwatch, black strap",
+          "price": 149,
+          "category": "tech",
+          "photo": "connectee"
+        },
+        {
+          "name": "Stroll camera",
+          "desc": "Mirrorless, brown leather finish",
+          "price": 420,
+          "category": "tech",
+          "photo": "appareil"
+        },
+        {
+          "name": "Sage sneakers",
+          "desc": "High-top, green canvas",
+          "price": 75,
+          "category": "mode",
+          "photo": "baskets"
+        },
+        {
+          "name": "Garden clutch",
+          "desc": "Floral print, fine chain",
+          "price": 59,
+          "category": "mode",
+          "photo": "pochette"
+        },
+        {
+          "name": "Shade sunglasses",
+          "desc": "Tinted lenses, black frame",
+          "price": 45,
+          "category": "mode",
+          "photo": "lunettes"
+        },
+        {
+          "name": "Clear watch",
+          "desc": "White dial, steel strap",
+          "price": 95,
+          "category": "mode",
+          "photo": "montre"
+        }
+      ],
+      "add": "Add",
+      "added": "Add another",
+      "emptyCart": "Your cart is empty.",
+      "close": "Close the cart",
+      "less": "Remove one: {name}",
+      "more": "Add one: {name}",
+      "total": "Total",
+      "pay": "Go to payment",
+      "done": "Simulated order",
+      "doneText": "This is where the customer would pay by card and receive a confirmation. No payment was made.",
+      "heroAlt": "Sage green sneakers lying on a pair of jeans",
+      "featuredTitle": "A good reason to go out and take photos",
+      "addToCart": "Add to cart"
+    },
+    "garage": {
+      "navServices": "Services",
+      "navQuote": "Quote",
+      "title": "Your car in <gold>good hands</gold>",
+      "intro": "Servicing, brakes, tyres and diagnostics. We explain the fault, then we fix it.",
+      "quote": "Estimate my repairs",
+      "servicesTitle": "What does it need?",
+      "hint": "Select the jobs, the estimate updates.",
+      "services": [
+        {
+          "name": "Oil and filters",
+          "desc": "Oil, oil filter, fluid levels",
+          "price": 89,
+          "photo": "vidange"
+        },
+        {
+          "name": "Brake pads",
+          "desc": "Front axle, disc check",
+          "price": 139,
+          "photo": "freins"
+        },
+        {
+          "name": "Four tyres",
+          "desc": "Fitting and balancing",
+          "price": 320,
+          "photo": "pneus"
+        },
+        {
+          "name": "Electronic diagnostics",
+          "desc": "Fault reading and report",
+          "price": 59,
+          "photo": "diagnostic"
+        },
+        {
+          "name": "Air conditioning",
+          "desc": "Recharge and leak test",
+          "price": 95,
+          "photo": "clim"
+        },
+        {
+          "name": "Battery",
+          "desc": "Replacement and recycling",
+          "price": 129,
+          "photo": "batterie"
+        }
+      ],
+      "vehicle": "Your vehicle",
+      "sizes": [
+        "City car",
+        "Saloon",
+        "SUV or van"
+      ],
+      "estimate": "Estimate",
+      "none": "Select at least one job",
+      "around": "Indicative amount, for demo purposes.",
+      "model": "Make and model",
+      "message": "A noise, a warning light? Tell us",
+      "submit": "Request the quote",
+      "done": "Request ready, {name}",
+      "doneText": "The garage would receive your request for {model}, with an estimate of {amount}.",
+      "heroAlt": "A mechanic pouring oil into a car engine"
+    }
+  },
   "meta": {
+    "portfolio": {
+      "title": "Portfolio: website examples | SkaleFlow",
+      "description": "Four demo websites to try: restaurant, hair salon, online store and car repair shop. Designed and built by SkaleFlow."
+    },
     "home": {
       "title": "SkaleFlow — UGC videos and web development",
       "description": "UGC video production for Meta and TikTok, and tailor-made professional websites."
@@ -233,13 +658,14 @@
     "privacyLink": "Privacy Policy",
     "legalLink": "Legal Notice"
   },
-    "nav": {
-        "services": "Services",
-        "methode": "Process",
-        "contact": "Contact",
-        "cta": "Book a call"
-    },
-      "privacy": {
+  "nav": {
+    "portfolio": "Portfolio",
+    "services": "Services",
+    "methode": "Process",
+    "contact": "Contact",
+    "cta": "Book a call"
+  },
+  "privacy": {
     "title": "Privacy Policy",
     "lastUpdated": "Last updated",
     "intro": "SkaleFlow takes the protection of your personal data seriously. This page explains what data we collect through skaleflow.co, why, and how you can exercise your rights.",
@@ -284,13 +710,13 @@
         "heading": "10. Hosting",
         "body": "This site is hosted by Vercel Inc., which may process technical connection data strictly as part of hosting the site."
       },
-    {
+      {
         "heading": "11. Additional information for US residents",
         "body": "If you live in the United States, including California, you may have the following rights regarding your personal information:\n• The right to know what we collect and how we use it\n• The right to request deletion or correction\n• The right to opt out of the sale or sharing of your personal information\n• The right not to be discriminated against for exercising these rights\n\nWhat we collect: your name, business email, company name, state/country, and the details you give us when booking a call.\n\nWhy we collect it: to schedule and prepare our call, to contact you about our services, and to prepare a contract if we work together.\n\nWho we share it with: we do not sell your personal information, and we do not share it for cross-context behavioral advertising. We share it only with service providers who help us run our business (for example, scheduling, email and website hosting tools), under contract.\n\nWe keep prospect information for 3 years after our last interaction with you. If we work together, we keep your contract and billing records for as long as the law requires.\n\nHow to exercise your rights: email us at jawed@skaleflow.net. We will respond within 45 days."
-    }
+      }
     ]
   },
-    "legal": {
+  "legal": {
     "title": "Legal Notice",
     "sections": [
       {

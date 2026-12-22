@@ -2,26 +2,36 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useTranslations, useLocale } from "next-intl";
 import Logo from "@/components/Logo";
 import PillLink from "@/components/PillLink";
 
-/** Sans `home`, la barre n'affiche que le logo et la langue (page d'accueil). */
+/** Sans `home`, la barre n'affiche que le logo, le portfolio et la langue (page d'accueil). */
 export default function Navbar({ home }: { home?: "ugc" | "dev" }) {
   const [open, setOpen] = useState(false);
   const t = useTranslations("nav");
   const locale = useLocale();
 
+  const pathname = usePathname();
+
+  const path = home ? `/${home}` : "";
+  const homePath = `/${locale}${path}`;
+  // Hors de la page principale, les ancres doivent d'abord y ramener.
+  const anchor = (id: string) => (pathname === homePath ? `#${id}` : `${homePath}#${id}`);
+  const portfolio = { label: t("portfolio"), href: `/${locale}/portfolio` };
+
   const links = home
     ? [
-        { label: t("services"), href: "#services" },
-        { label: t("methode"), href: "#methode" },
-        { label: t("contact"), href: "#contact" },
+        { label: t("services"), href: anchor("services") },
+        ...(home === "dev" ? [portfolio] : []),
+        { label: t("methode"), href: anchor("methode") },
+        { label: t("contact"), href: anchor("contact") },
       ]
-    : [];
+    : [portfolio];
 
   const otherLocale = locale === "fr" ? "en" : "fr";
-  const path = home ? `/${home}` : "";
+  const otherPath = pathname.replace(/^\/(fr|en)(?=\/|$)/, `/${otherLocale}`);
   const linkStyle = "text-[15px] font-medium text-text hover:text-primary transition-colors";
 
   return (
@@ -30,7 +40,7 @@ export default function Navbar({ home }: { home?: "ugc" | "dev" }) {
           open ? "bg-white" : "bg-white/85 backdrop-blur-xl"
         }`}>
         <div className="flex items-center justify-between h-16 pl-3 pr-2.5">
-          <Link href={`/${locale}${path}`}>
+          <Link href={homePath}>
             <Logo />
           </Link>
 
@@ -40,11 +50,11 @@ export default function Navbar({ home }: { home?: "ugc" | "dev" }) {
                 {link.label}
               </a>
             ))}
-            <Link href={`/${otherLocale}${path}`} className={`${linkStyle} uppercase`}>
+            <Link href={otherPath} className={`${linkStyle} uppercase`}>
               {otherLocale}
             </Link>
             {home && (
-              <PillLink href="#contact" className="text-[15px] py-1! pr-1!">
+              <PillLink href={anchor("contact")} className="text-[15px] py-1! pr-1!">
                 {t("cta")}
               </PillLink>
             )}
@@ -74,7 +84,7 @@ export default function Navbar({ home }: { home?: "ugc" | "dev" }) {
               </a>
             ))}
             <Link
-              href={`/${otherLocale}${path}`}
+              href={otherPath}
               onClick={() => setOpen(false)}
               className="py-2.5 text-lg font-medium uppercase"
             >

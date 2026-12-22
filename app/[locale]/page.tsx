@@ -20,6 +20,7 @@ const item: Variants = {
 export default function StartPage() {
   const t = useTranslations("start");
   const f = useTranslations("footer");
+  const n = useTranslations("nav");
   const locale = useLocale();
 
   const cards = [
@@ -92,7 +93,10 @@ export default function StartPage() {
             <span>
               © {new Date().getFullYear()} SkaleFlow. {f("rights")}
             </span>
-            <div className="flex gap-6">
+            <div className="flex flex-wrap justify-center gap-x-6 gap-y-3">
+              <Link href={`/${locale}/portfolio`} className="hover:text-primary transition-colors">
+                {n("portfolio")}
+              </Link>
               <Link href={`/${locale}/privacy`} className="hover:text-primary transition-colors">
                 {f("privacyLink")}
               </Link>
