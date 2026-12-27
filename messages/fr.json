@@ -481,7 +481,7 @@
     },
     "services": {
       "badge": "Nos offres",
-      "title": "Deux offres, simples et claires",
+      "title": "Trois offres, simples et claires",
       "recommendedBadge": "Recommandé",
       "offers": [
         {
@@ -499,15 +499,25 @@
         },
         {
           "tier": "Suivi",
-          "title": "Maintenance et/ou SEO local",
-          "price": "A partir de 50 €/mois",
-          "description": "On garde votre site à jour et on travaille votre visibilité locale pour que vos clients vous trouvent.",
+          "title": "Maintenance",
+          "price": "50 €/mois",
+          "description": "On garde votre site à jour, sauvegardé et en ligne, sans que vous ayez à vous en occuper.",
           "features": [
             "Mises à jour et sauvegardes régulières",
             "Modifications et corrections de contenu",
-            "Optimisation de votre fiche Google",
-            "Référencement local (SEO)",
             "Tarifs transparents, sans surprise"
+          ],
+          "cta": "Demander un devis"
+        },
+        {
+          "tier": "Suivi et visibilité",
+          "title": "Maintenance + SEO local",
+          "price": "80 €/mois",
+          "description": "On garde votre site à jour et on travaille votre visibilité locale pour que vos clients vous trouvent.",
+          "features": [
+            "Tout ce qui est inclus dans l'offre Maintenance",
+            "Référencement local (SEO)",
+            "Optimisation de votre fiche Google"
           ],
           "cta": "Demander un devis"
         }

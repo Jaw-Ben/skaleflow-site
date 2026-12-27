@@ -220,7 +220,7 @@ type Offer = {
 function Services({ variant }: SectionProps) {
   const t = useTranslations(ns(variant, "services"));
   const offers = t.raw("offers") as Offer[];
-  const compact = offers.length > 2;
+  const compact = offers.length > 3;
 
   return (
     <section id="services" className="bg-band">
@@ -235,7 +235,7 @@ function Services({ variant }: SectionProps) {
 
         <div
           className={`grid items-stretch gap-5 ${
-            compact ? "sm:grid-cols-2 xl:grid-cols-4" : "md:grid-cols-2"
+            compact ? "sm:grid-cols-2 xl:grid-cols-4" : "lg:grid-cols-3"
           }`}
         >
           {offers.map((offer, i) => {
@@ -246,7 +246,7 @@ function Services({ variant }: SectionProps) {
               <motion.div
                 key={offer.title}
                 variants={item}
-                className={`rounded-4xl ${compact ? "p-6" : "p-7 md:p-10"} flex flex-col ${
+                className={`rounded-4xl ${compact ? "p-6" : "p-7 xl:p-8"} flex flex-col ${
                   highlighted
                     ? "glow-blue text-white shadow-[0_30px_60px_-25px_rgb(43_70_240/0.7)]"
                     : "bg-surface border border-line"
@@ -267,7 +267,11 @@ function Services({ variant }: SectionProps) {
                 {offer.description && (
                   <p className={`mt-3 leading-relaxed ${muted}`}>{offer.description}</p>
                 )}
-                <p className="mt-7 text-4xl md:text-[2.75rem] leading-none font-semibold tracking-tighter">
+                <p
+                  className={`mt-7 leading-none font-semibold tracking-tighter ${
+                    compact ? "text-4xl md:text-[2.75rem]" : "text-[1.625rem] sm:text-4xl lg:text-[1.625rem] xl:text-[2rem]"
+                  }`}
+                >
                   {offer.price}
                   {offer.period && (
                     <span className={`block mt-2.5 text-sm font-normal tracking-normal ${muted}`}>

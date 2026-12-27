@@ -481,7 +481,7 @@
     },
     "services": {
       "badge": "Our offers",
-      "title": "Two simple, clear offers",
+      "title": "Three simple, clear offers",
       "recommendedBadge": "Recommended",
       "offers": [
         {
@@ -499,15 +499,25 @@
         },
         {
           "tier": "Follow-up",
-          "title": "Maintenance and/or local SEO",
-          "price": "From €50/month",
-          "description": "We keep your website up to date and work on your local visibility so customers can find you.",
+          "title": "Maintenance",
+          "price": "€50/month",
+          "description": "We keep your website up to date, backed up and online, so you never have to think about it.",
           "features": [
             "Regular updates and backups",
             "Content changes and fixes",
-            "Google Business profile optimisation",
-            "Local SEO",
             "Transparent pricing, no surprises"
+          ],
+          "cta": "Request a quote"
+        },
+        {
+          "tier": "Follow-up and visibility",
+          "title": "Maintenance + local SEO",
+          "price": "€80/month",
+          "description": "We keep your website up to date and work on your local visibility so customers can find you.",
+          "features": [
+            "Everything in the Maintenance offer",
+            "Local SEO",
+            "Google Business profile optimisation"
           ],
           "cta": "Request a quote"
         }
