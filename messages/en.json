@@ -435,7 +435,7 @@
     },
     "dev": {
       "title": "Tailor-made professional websites | SkaleFlow",
-      "description": "Tailor-made websites for new businesses, with maintenance and local SEO. We handle design, launch, domain name and hosting."
+      "description": "Tailor-made websites and online stores, custom-built or on Shopify, with maintenance and local SEO. We handle design, launch and hosting."
     },
     "privacy": {
       "title": "Privacy Policy | SkaleFlow",
@@ -444,6 +444,22 @@
     "legal": {
       "title": "Legal Notice | SkaleFlow",
       "description": "Publisher, hosting provider and legal information for the SkaleFlow website."
+    },
+    "restaurant": {
+      "title": "Restaurant website design | SkaleFlow",
+      "description": "Tailor-made restaurant websites from €500: a menu that reads well on mobile, opening hours, contact and booking if you need it. Try the demo."
+    },
+    "salon": {
+      "title": "Hair salon and barbershop website design | SkaleFlow",
+      "description": "Tailor-made websites for hair salons and barbers from €500: services, prices, photos and contact. Try the appointment demo."
+    },
+    "garage": {
+      "title": "Car repair shop website design | SkaleFlow",
+      "description": "Tailor-made garage websites from €500: services, call button and quote requests. Try the demo with its repair estimate."
+    },
+    "boutique": {
+      "title": "Online store design, Shopify or custom-built | SkaleFlow",
+      "description": "Online stores on Shopify or custom-built, from €800: product pages, cart and online payment. Try the demo."
     }
   },
   "start": {
@@ -481,8 +497,23 @@
     },
     "services": {
       "badge": "Our offers",
-      "title": "Three simple, clear offers",
+      "title": "Four simple, clear offers",
       "recommendedBadge": "Recommended",
+      "intro": "Choose your website, then add monthly care if you want it, with or without SEO.",
+      "steps": [
+        {
+          "label": "Step 1",
+          "title": "We build your website",
+          "note": "Showcase or store, paid once"
+        },
+        {
+          "label": "Step 2, optional",
+          "title": "We look after it every month",
+          "note": "With or without local SEO"
+        }
+      ],
+      "examplesLabel": "Example combinations",
+      "then": "then",
       "offers": [
         {
           "tier": "Creation",
@@ -498,6 +529,19 @@
           "cta": "Request a quote"
         },
         {
+          "tier": "Creation",
+          "title": "Online store",
+          "price": "From €800",
+          "description": "A store on Shopify or custom-built, with your products, the cart and online payment.",
+          "features": [
+            "Shopify or custom-built, to suit the way you sell",
+            "Product pages, catalogue and cart",
+            "Online card payment",
+            "Mobile-friendly design and launch"
+          ],
+          "cta": "Request a quote"
+        },
+        {
           "tier": "Follow-up",
           "title": "Maintenance",
           "price": "€50/month",
@@ -507,7 +551,8 @@
             "Content changes and fixes",
             "Transparent pricing, no surprises"
           ],
-          "cta": "Request a quote"
+          "cta": "Request a quote",
+          "recommended": true
         },
         {
           "tier": "Follow-up and visibility",
@@ -557,6 +602,312 @@
       "button": "Book a call"
     }
   },
+  "metiers": {
+    "book": "Book a call",
+    "tryDemo": "Try the demo",
+    "pricesBadge": "Pricing",
+    "allOffers": "See offer details",
+    "faqBadge": "Common questions",
+    "restaurant": {
+      "link": "Restaurant website design",
+      "hero": {
+        "badge": "Restaurant website design",
+        "titleBefore": "A restaurant website that",
+        "titleHighlight": "makes people hungry",
+        "description": "Your menu, opening hours and a way to book, readable in seconds on a phone. We build the website, you stay in the kitchen.",
+        "caption": "Brindille, a fictional restaurant created for this demo."
+      },
+      "needs": {
+        "badge": "The essentials",
+        "title": "What your guests look for before they come",
+        "intro": "Often standing up, on their phone, choosing between two places. Your website has to answer right away.",
+        "items": [
+          {
+            "title": "Your menu, with no PDF to zoom into",
+            "description": "Starters, mains, desserts and prices on a real page, easy to read on a phone and easy for Google to understand."
+          },
+          {
+            "title": "Your opening hours and address",
+            "description": "Opening days, lunch and dinner times, directions: all visible without searching."
+          },
+          {
+            "title": "A simple way to book",
+            "description": "A one-tap call button and a contact form. Online booking can be added if you need it."
+          },
+          {
+            "title": "The feel of your dining room",
+            "description": "Your photos of the food and the room, shown at their best in a design that suits your restaurant."
+          }
+        ]
+      },
+      "demo": {
+        "title": "Take a seat at Brindille",
+        "description": "Open the demo the way a guest would: browse the menu, filter the dishes, book a table. Nothing is sent, so feel free to try everything."
+      },
+      "pricesTitle": "A clear budget from the start",
+      "faq": {
+        "title": "Before you start",
+        "items": [
+          {
+            "question": "How much does a restaurant website cost?",
+            "answer": "From €500 for a tailor-made showcase website, including the domain name and launch. You get a quote before committing."
+          },
+          {
+            "question": "Is online booking included?",
+            "answer": "The showcase website includes a call button and a contact form. Online booking is priced separately in the quote, because it depends on how you work: number of guests, sittings, any tool you already use."
+          },
+          {
+            "question": "Who updates the menu when it changes?",
+            "answer": "With the Maintenance offer, at €50 per month, you send us your new dishes and prices and we publish them for you."
+          },
+          {
+            "question": "Will my restaurant show up on Google?",
+            "answer": "The website is built to be easy for Google to read. To work on your visibility in your town, the Maintenance + local SEO offer adds local SEO and optimisation of your Google Business profile. Nobody can guarantee a specific position."
+          },
+          {
+            "question": "I'm already on Instagram, do I need a website?",
+            "answer": "They work together. Instagram makes people want to come. The website answers practical questions such as the menu, prices and opening hours, without scrolling through your posts."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Let's talk about your restaurant",
+        "description": "A first call, free and with no commitment, at a time that suits you between services.",
+        "button": "Book a call"
+      }
+    },
+    "salon": {
+      "link": "Hair salon website design",
+      "hero": {
+        "badge": "Hair salon website design",
+        "titleBefore": "A salon website that",
+        "titleHighlight": "fills your diary",
+        "description": "Your services, your prices and a way to book, all within thumb's reach. For hair salons and barbershops.",
+        "caption": "Mèche, a fictional salon created for this demo."
+      },
+      "needs": {
+        "badge": "The client's view",
+        "title": "Everything to know before sitting down",
+        "intro": "People rarely pick a new hairdresser at random. Before trusting you with their hair, they want to see, compare and understand.",
+        "items": [
+          {
+            "title": "Your services and prices",
+            "description": "Cuts, colour, beards, treatments: each service with its price and duration, so there are no bad surprises."
+          },
+          {
+            "title": "Your work in photos",
+            "description": "Your cuts, colours and fades, sorted on one page instead of lost in a social feed."
+          },
+          {
+            "title": "An easy way to book",
+            "description": "A button to call the salon, a contact form, or a link to the booking tool you already use."
+          },
+          {
+            "title": "The team and the place",
+            "description": "A first name, a face, a speciality: people know who they will meet before they walk in."
+          }
+        ]
+      },
+      "demo": {
+        "title": "Take a chair at Mèche",
+        "description": "Build a barber appointment: add a cut and a beard trim, watch the price and duration add up, then pick a time slot. This is a demo, no appointment is actually made."
+      },
+      "pricesTitle": "Prices on display, just like yours",
+      "faq": {
+        "title": "What salons ask us",
+        "items": [
+          {
+            "question": "What does a hair salon website cost?",
+            "answer": "The showcase website starts at €500. It includes a tailor-made design, home, services and contact pages, the domain name and launch. The quote sets the amount before we start."
+          },
+          {
+            "question": "I already use a booking tool, can I keep it?",
+            "answer": "Yes. We add a clear button to your booking page on every page of the site. You keep your diary and your habits."
+          },
+          {
+            "question": "Can clients book directly on the website?",
+            "answer": "It can be done, as in the Mèche demo. This feature is not part of the basic showcase website: it is priced separately, depending on the number of stylists and your opening hours."
+          },
+          {
+            "question": "I don't have professional photos, is that a problem?",
+            "answer": "No. Sharp phone photos taken near a window are enough to start with. We tell you which ones to take and choose the best with you."
+          },
+          {
+            "question": "How can people nearby find my salon?",
+            "answer": "Many people look for a hairdresser directly on Google Maps. The Maintenance + local SEO offer, at €80 per month, works on your Google profile and your pages for these nearby searches, with no ranking promise."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Let's talk about your salon",
+        "description": "A free call with no commitment, in a quiet moment or on your day off.",
+        "button": "Book a call"
+      }
+    },
+    "garage": {
+      "link": "Car repair shop website design",
+      "hero": {
+        "badge": "Car repair shop website design",
+        "titleBefore": "A garage website that",
+        "titleHighlight": "earns trust",
+        "description": "Your services, your contact details and a quote request that is easy to send. Drivers know what you do and how to reach you.",
+        "caption": "Bielle, a fictional garage created for this demo."
+      },
+      "needs": {
+        "badge": "The driver's view",
+        "title": "A warning light comes on, they need a garage",
+        "intro": "They are worried about the car and about the bill. Your website has to reassure them and let them reach you right away.",
+        "items": [
+          {
+            "title": "The phone comes first",
+            "description": "A call button visible as soon as the page opens. When a car breaks down, nobody wants to hunt for a number."
+          },
+          {
+            "title": "A list of the jobs you do",
+            "description": "Servicing, brakes, tyres, diagnostics, air conditioning: drivers see at once whether you can fix their problem."
+          },
+          {
+            "title": "A complete quote request",
+            "description": "Model, mileage, symptoms: the form asks the right questions, so you call back with the right information."
+          },
+          {
+            "title": "Reasons to believe you",
+            "description": "Brands you work on, qualifications, photos of the workshop: solid facts rather than big promises."
+          }
+        ]
+      },
+      "demo": {
+        "title": "Take Bielle for a drive",
+        "description": "Choose a type of vehicle, tick some jobs and watch the estimate add up. The amounts are only examples and no request is sent."
+      },
+      "pricesTitle": "A clear quote, with no hidden lines",
+      "faq": {
+        "title": "What garages ask us",
+        "items": [
+          {
+            "question": "How much should I plan for a garage website?",
+            "answer": "From €500 for a tailor-made showcase website: garage presentation, services, contact, domain name and launch. If you need more, the quote lists it."
+          },
+          {
+            "question": "Is the estimate calculator from the demo included?",
+            "answer": "No, it is an option priced separately. It requires setting your prices for each job and type of vehicle. The basic website has a contact form to receive requests."
+          },
+          {
+            "question": "Do I have to show my prices on the website?",
+            "answer": "That is up to you. We can show a starting price for common jobs, such as an oil change, and offer a quote for the rest."
+          },
+          {
+            "question": "I have no time to look after a website, what can I do?",
+            "answer": "We prepare the website from one call and a few photos. After that, the Maintenance offer at €50 per month covers updates, backups and changes to your hours or services."
+          },
+          {
+            "question": "Does a website help people nearby find me?",
+            "answer": "Yes, it gives Google clear information about your services and your town. To go further, the €80 per month offer adds local SEO and work on your Google profile. The position you reach also depends on the competition around you."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Let's talk about your garage",
+        "description": "A free call with no commitment to see where you stand, like a first diagnostic.",
+        "button": "Book a call"
+      }
+    },
+    "boutique": {
+      "link": "Online store design",
+      "hero": {
+        "badge": "Online store design",
+        "titleBefore": "An online store that",
+        "titleHighlight": "makes people want to buy",
+        "description": "On Shopify or fully custom-built, from €800. Your products well presented, a simple cart and a direct route to payment.",
+        "caption": "Sauge, a fictional store created for this demo."
+      },
+      "needs": {
+        "badge": "The shopper's view",
+        "title": "From first glance to payment",
+        "intro": "Every hesitation can cost you a cart. We remove the obstacles one by one.",
+        "items": [
+          {
+            "title": "Complete product pages",
+            "description": "Photos, price, sizes, stock, materials: shoppers find the answer without having to write to you."
+          },
+          {
+            "title": "A catalogue that is easy to browse",
+            "description": "Clear categories and useful filters, whether you sell ten items or several hundred."
+          },
+          {
+            "title": "A cart always within reach",
+            "description": "The total is visible, quantities change in one tap, and the order is completed in a few steps."
+          },
+          {
+            "title": "Delivery and returns made clear",
+            "description": "Costs, delivery times and conditions are shown before payment, not discovered at the last step."
+          }
+        ]
+      },
+      "options": {
+        "badge": "Two solutions",
+        "title": "Shopify or custom-built?",
+        "intro": "Both start at €800. We choose together the one that suits the way you sell.",
+        "items": [
+          {
+            "title": "Shopify",
+            "description": "To run your store yourself, with a proven tool.",
+            "points": [
+              "Products, stock and orders from a simple interface",
+              "Payment and delivery already built into the tool",
+              "Many apps available to add features",
+              "Shopify subscription paid by you, on top of the design"
+            ]
+          },
+          {
+            "title": "Custom-built",
+            "description": "For a store that looks like no other.",
+            "points": [
+              "Design and buying journey made for your products",
+              "Features to match: personalisation, quotes, booking",
+              "No subscription to a sales platform",
+              "Card payment through Stripe, which charges its own fees"
+            ]
+          }
+        ]
+      },
+      "demo": {
+        "title": "Go shopping at Sauge",
+        "description": "Filter the catalogue, fill the cart, change the quantities and go all the way to payment. It is simulated: no card is requested and nothing is charged."
+      },
+      "pricesTitle": "The starting price, up front",
+      "faq": {
+        "title": "Before you open",
+        "items": [
+          {
+            "question": "How much does an online store cost?",
+            "answer": "From €800, on Shopify or custom-built. The final price mostly depends on the number of products to put online and the features you need. The quote sets it out before we start."
+          },
+          {
+            "question": "Shopify or custom-built, how do I choose?",
+            "answer": "Shopify suits you if you want to add products yourself and start selling quickly. Custom-built makes sense if the way you sell is unusual or if you want a design that is truly yours. We discuss it during the call."
+          },
+          {
+            "question": "Are there costs on top of the design?",
+            "answer": "Yes, and it is better to know them first. With Shopify, you pay the subscription directly to Shopify. In both cases, the payment provider charges a fee on each sale."
+          },
+          {
+            "question": "Can I add products myself?",
+            "answer": "With Shopify, yes, from your admin area, and we show you how. For a custom-built store, we can include an admin area in the quote, or handle it for you with the Maintenance offer."
+          },
+          {
+            "question": "I already have a physical shop, does it work together?",
+            "answer": "Yes. You can start with a selection of products, offer in-store pickup, then grow the catalogue as sales come in."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Let's talk about your store",
+        "description": "A free call with no commitment to talk about your products and choose the right solution.",
+        "button": "Book a call"
+      }
+    }
+  },
   "hero": {
     "badge": "Growth Partner Agency",
     "titleBefore": "We scale your DTC brand with",
@@ -601,7 +952,8 @@
           "Human creators on request when a brand needs it",
           "Formats optimized for Meta & TikTok"
         ],
-        "cta": "Book a call"
+        "cta": "Book a call",
+        "recommended": true
       },
       {
         "tier": "25 videos per month",

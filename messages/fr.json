@@ -435,7 +435,7 @@
     },
     "dev": {
       "title": "Création de site web professionnel sur mesure | SkaleFlow",
-      "description": "Sites vitrines sur mesure pour les entreprises qui démarrent, maintenance et SEO local. On s'occupe du design, de la mise en ligne et de l'hébergement."
+      "description": "Sites vitrines et boutiques en ligne sur mesure ou Shopify, maintenance et SEO local. On s'occupe du design, de la mise en ligne et de l'hébergement."
     },
     "privacy": {
       "title": "Politique de confidentialité | SkaleFlow",
@@ -444,6 +444,22 @@
     "legal": {
       "title": "Mentions légales | SkaleFlow",
       "description": "Éditeur, hébergeur et informations légales du site SkaleFlow."
+    },
+    "restaurant": {
+      "title": "Création de site web pour restaurant | SkaleFlow",
+      "description": "Site de restaurant sur mesure, à partir de 500 € : carte lisible sur mobile, horaires, contact et réservation selon vos besoins. Essayez la démo."
+    },
+    "salon": {
+      "title": "Création de site pour salon de coiffure et barbier | SkaleFlow",
+      "description": "Site sur mesure pour coiffeurs et barbiers, à partir de 500 € : prestations, tarifs, photos et prise de contact. Essayez la démo de rendez-vous."
+    },
+    "garage": {
+      "title": "Création de site pour garage automobile | SkaleFlow",
+      "description": "Site sur mesure pour garages, à partir de 500 € : services, bouton d'appel et demandes de devis. Essayez la démo avec estimation des travaux."
+    },
+    "boutique": {
+      "title": "Création de boutique en ligne, Shopify ou sur mesure | SkaleFlow",
+      "description": "Boutique en ligne sur Shopify ou sur mesure, à partir de 800 € : fiches produit, panier et paiement en ligne. Essayez la démo."
     }
   },
   "start": {
@@ -481,19 +497,47 @@
     },
     "services": {
       "badge": "Nos offres",
-      "title": "Trois offres, simples et claires",
+      "title": "Quatre offres, simples et claires",
       "recommendedBadge": "Recommandé",
+      "intro": "Choisissez votre site, puis ajoutez un suivi mensuel si vous le souhaitez, avec ou sans SEO.",
+      "steps": [
+        {
+          "label": "Étape 1",
+          "title": "On crée votre site",
+          "note": "Vitrine ou boutique, payé une fois"
+        },
+        {
+          "label": "Étape 2, en option",
+          "title": "On s'en occupe chaque mois",
+          "note": "Avec ou sans SEO local"
+        }
+      ],
+      "examplesLabel": "Exemples de combinaisons",
+      "then": "puis",
       "offers": [
         {
           "tier": "Création",
           "title": "Site vitrine",
-          "price": "A partir de 500 €",
+          "price": "À partir de 500 €",
           "description": "Un site professionnel sur mesure qui présente votre activité et facilite la prise de contact.",
           "features": [
             "Design sur mesure, adapté mobile",
             "Pages essentielles : accueil, services, contact",
             "Bouton d'appel et formulaire de contact",
             "Nom de domaine et mise en ligne"
+          ],
+          "cta": "Demander un devis"
+        },
+        {
+          "tier": "Création",
+          "title": "Boutique en ligne",
+          "price": "À partir de 800 €",
+          "description": "Une boutique sur Shopify ou sur mesure, avec vos produits, le panier et le paiement en ligne.",
+          "features": [
+            "Shopify ou sur mesure, selon votre façon de vendre",
+            "Fiches produit, catalogue et panier",
+            "Paiement en ligne par carte",
+            "Design adapté mobile et mise en ligne"
           ],
           "cta": "Demander un devis"
         },
@@ -507,7 +551,8 @@
             "Modifications et corrections de contenu",
             "Tarifs transparents, sans surprise"
           ],
-          "cta": "Demander un devis"
+          "cta": "Demander un devis",
+          "recommended": true
         },
         {
           "tier": "Suivi et visibilité",
@@ -557,6 +602,312 @@
       "button": "Réserver un appel"
     }
   },
+  "metiers": {
+    "book": "Réserver un appel",
+    "tryDemo": "Essayer la démo",
+    "pricesBadge": "Tarifs",
+    "allOffers": "Détail des offres",
+    "faqBadge": "Questions fréquentes",
+    "restaurant": {
+      "link": "Création de site pour restaurant",
+      "hero": {
+        "badge": "Création de site pour restaurant",
+        "titleBefore": "Un site de restaurant qui",
+        "titleHighlight": "donne faim",
+        "description": "Votre carte, vos horaires et le moyen de réserver, lisibles en quelques secondes sur mobile. On crée le site, vous restez en cuisine.",
+        "caption": "Brindille, un restaurant fictif imaginé pour cette démonstration."
+      },
+      "needs": {
+        "badge": "L'essentiel",
+        "title": "Ce que vos clients cherchent avant de venir",
+        "intro": "Souvent debout, sur leur téléphone, en hésitant entre deux adresses. Votre site doit leur répondre tout de suite.",
+        "items": [
+          {
+            "title": "Votre carte, sans PDF à agrandir",
+            "description": "Entrées, plats, desserts et prix sur une vraie page, qui se lit sans zoomer et que Google peut comprendre."
+          },
+          {
+            "title": "Vos horaires et votre adresse",
+            "description": "Jours d'ouverture, services du midi et du soir, itinéraire : visibles sans avoir à chercher."
+          },
+          {
+            "title": "Un moyen simple de réserver",
+            "description": "Un bouton pour appeler en un geste et un formulaire de contact. La réservation en ligne s'ajoute selon votre besoin."
+          },
+          {
+            "title": "L'ambiance de votre salle",
+            "description": "Vos photos de plats et de salle, mises en valeur dans un design à l'image de votre maison."
+          }
+        ]
+      },
+      "demo": {
+        "title": "Passez à table avec Brindille",
+        "description": "Ouvrez la démo comme le ferait un client : parcourez la carte, filtrez les plats, réservez une table. Rien n'est envoyé, vous pouvez tout essayer."
+      },
+      "pricesTitle": "Un budget clair dès le départ",
+      "faq": {
+        "title": "Avant de vous lancer",
+        "items": [
+          {
+            "question": "Combien coûte un site de restaurant ?",
+            "answer": "À partir de 500 € pour un site vitrine sur mesure, avec le nom de domaine et la mise en ligne. Vous recevez un devis avant de vous engager."
+          },
+          {
+            "question": "La réservation en ligne est-elle comprise ?",
+            "answer": "Le site vitrine comprend un bouton d'appel et un formulaire de contact. La réservation en ligne est chiffrée à part dans le devis, car elle dépend de votre organisation : nombre de couverts, services, outil déjà en place."
+          },
+          {
+            "question": "Qui met la carte à jour quand elle change ?",
+            "answer": "Avec l'offre Maintenance, à 50 € par mois, vous nous envoyez vos nouveaux plats et vos prix, et on s'occupe de les publier."
+          },
+          {
+            "question": "Mon restaurant apparaîtra-t-il sur Google ?",
+            "answer": "Le site est conçu pour être lu facilement par Google. Pour travailler votre visibilité dans votre ville, l'offre Maintenance + SEO local ajoute le référencement local et l'optimisation de votre fiche Google. Personne ne peut garantir une position précise."
+          },
+          {
+            "question": "Je suis déjà sur Instagram, ai-je besoin d'un site ?",
+            "answer": "Les deux se complètent. Instagram donne envie. Le site répond aux questions pratiques, comme la carte, les prix ou les horaires, sans avoir à fouiller dans vos publications."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Parlons de votre restaurant",
+        "description": "Un premier échange gratuit et sans engagement, à l'heure qui vous arrange entre deux services.",
+        "button": "Réserver un appel"
+      }
+    },
+    "salon": {
+      "link": "Création de site pour salon de coiffure",
+      "hero": {
+        "badge": "Création de site pour salon de coiffure",
+        "titleBefore": "Un site de coiffeur qui",
+        "titleHighlight": "remplit l'agenda",
+        "description": "Vos prestations, vos tarifs et le moyen de prendre rendez-vous, à portée de pouce. Pour les salons de coiffure et les barbiers.",
+        "caption": "Mèche, un salon fictif imaginé pour cette démonstration."
+      },
+      "needs": {
+        "badge": "Côté client",
+        "title": "Tout savoir avant de s'asseoir",
+        "intro": "On change rarement de coiffeur au hasard. Avant de vous confier sa tête, un nouveau client veut voir, comparer et comprendre.",
+        "items": [
+          {
+            "title": "Vos prestations et leurs tarifs",
+            "description": "Coupe, couleur, barbe, soin : chaque prestation avec son prix et sa durée, pour venir sans mauvaise surprise."
+          },
+          {
+            "title": "Votre travail en photos",
+            "description": "Vos coupes, vos couleurs et vos dégradés, classés sur une page au lieu d'être perdus dans un fil d'actualité."
+          },
+          {
+            "title": "Un rendez-vous facile à prendre",
+            "description": "Un bouton pour appeler le salon, un formulaire de contact, ou un lien vers l'outil de réservation que vous utilisez déjà."
+          },
+          {
+            "title": "L'équipe et le lieu",
+            "description": "Un prénom, un visage, une spécialité : on sait à qui l'on s'adresse avant de pousser la porte."
+          }
+        ]
+      },
+      "demo": {
+        "title": "Prenez place chez Mèche",
+        "description": "Composez un rendez-vous de barbier : ajoutez une coupe et une taille de barbe, regardez le prix et la durée s'additionner, puis choisissez un créneau. C'est une démonstration, aucun rendez-vous n'est pris."
+      },
+      "pricesTitle": "Des tarifs affichés, comme chez vous",
+      "faq": {
+        "title": "Les questions des salons",
+        "items": [
+          {
+            "question": "Quel est le prix d'un site pour un salon de coiffure ?",
+            "answer": "Le site vitrine démarre à 500 €. Il comprend le design sur mesure, les pages accueil, prestations et contact, le nom de domaine et la mise en ligne. Le devis fixe le montant avant de commencer."
+          },
+          {
+            "question": "J'utilise déjà un outil de réservation, puis-je le garder ?",
+            "answer": "Oui. On place un bouton vers votre page de réservation, bien visible sur chaque page. Vous gardez votre agenda et vos habitudes."
+          },
+          {
+            "question": "Peut-on prendre rendez-vous directement sur le site ?",
+            "answer": "C'est possible, comme dans la démo Mèche. Ce module ne fait pas partie du site vitrine de base : on le chiffre à part, selon le nombre de coiffeurs et vos horaires."
+          },
+          {
+            "question": "Je n'ai pas de photos professionnelles, est-ce gênant ?",
+            "answer": "Non. Des photos nettes prises au téléphone, près d'une fenêtre, suffisent pour commencer. On vous indique lesquelles prendre et on choisit les meilleures avec vous."
+          },
+          {
+            "question": "Comment être trouvé par les gens du quartier ?",
+            "answer": "Beaucoup cherchent un coiffeur directement sur Google Maps. L'offre Maintenance + SEO local, à 80 € par mois, travaille votre fiche Google et vos pages pour ces recherches de proximité, sans promesse de classement."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Parlons de votre salon",
+        "description": "Un appel gratuit et sans engagement, pendant un creux de la journée ou le jour de fermeture.",
+        "button": "Réserver un appel"
+      }
+    },
+    "garage": {
+      "link": "Création de site pour garage automobile",
+      "hero": {
+        "badge": "Création de site pour garage automobile",
+        "titleBefore": "Un site de garage qui",
+        "titleHighlight": "inspire confiance",
+        "description": "Vos services, vos coordonnées et une demande de devis simple à envoyer. L'automobiliste sait ce que vous faites et comment vous joindre.",
+        "caption": "Bielle, un garage fictif imaginé pour cette démonstration."
+      },
+      "needs": {
+        "badge": "Côté automobiliste",
+        "title": "Un voyant s'allume, il cherche un garage",
+        "intro": "Il est inquiet pour sa voiture et pour la facture. Votre site doit le rassurer et lui permettre de vous joindre sans attendre.",
+        "items": [
+          {
+            "title": "Le téléphone en premier",
+            "description": "Un bouton d'appel visible dès l'ouverture de la page. En cas de panne, personne ne veut chercher un numéro."
+          },
+          {
+            "title": "La liste de vos interventions",
+            "description": "Vidange, freins, pneus, diagnostic, climatisation : on voit tout de suite si vous prenez en charge son problème."
+          },
+          {
+            "title": "Une demande de devis complète",
+            "description": "Modèle, kilométrage, symptômes : le formulaire pose les bonnes questions, et vous rappelez avec les bonnes informations."
+          },
+          {
+            "title": "Des raisons de vous croire",
+            "description": "Marques prises en charge, qualifications, photos de l'atelier : des éléments concrets, plutôt que de grandes promesses."
+          }
+        ]
+      },
+      "demo": {
+        "title": "Faites un tour chez Bielle",
+        "description": "Choisissez un type de véhicule, cochez des interventions et voyez l'estimation se calculer. Les montants sont donnés pour l'exemple et aucune demande n'est envoyée."
+      },
+      "pricesTitle": "Un devis net, sans ligne cachée",
+      "faq": {
+        "title": "Les questions des garagistes",
+        "items": [
+          {
+            "question": "Combien faut-il prévoir pour le site d'un garage ?",
+            "answer": "Comptez à partir de 500 € pour un site vitrine sur mesure : présentation du garage, services, contact, nom de domaine et mise en ligne. Si vous demandez plus, le devis le détaille."
+          },
+          {
+            "question": "Le calcul d'estimation de la démo est-il inclus ?",
+            "answer": "Non, c'est une option chiffrée séparément. Elle demande de définir vos tarifs par intervention et par type de véhicule. Le site de base contient un formulaire de contact pour recevoir les demandes."
+          },
+          {
+            "question": "Dois-je afficher mes prix sur le site ?",
+            "answer": "C'est vous qui choisissez. On peut indiquer un prix de départ pour les forfaits courants, comme la vidange, et proposer un devis pour le reste."
+          },
+          {
+            "question": "Je n'ai pas le temps de m'occuper d'un site, comment faire ?",
+            "answer": "On prépare le site à partir d'un appel et de quelques photos. Ensuite, l'offre Maintenance à 50 € par mois couvre les mises à jour, les sauvegardes et les changements d'horaires ou de services."
+          },
+          {
+            "question": "Un site aide-t-il à être trouvé près de chez moi ?",
+            "answer": "Oui, il donne à Google des informations claires sur vos services et votre ville. Pour aller plus loin, l'offre à 80 € par mois y ajoute le référencement local et l'optimisation de votre fiche Google. La position obtenue dépend aussi de la concurrence autour de vous."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Parlons de votre garage",
+        "description": "Un appel gratuit et sans engagement pour faire le point, comme un premier diagnostic.",
+        "button": "Réserver un appel"
+      }
+    },
+    "boutique": {
+      "link": "Création de boutique en ligne",
+      "hero": {
+        "badge": "Création de boutique en ligne",
+        "titleBefore": "Une boutique en ligne qui",
+        "titleHighlight": "donne envie d'acheter",
+        "description": "Sur Shopify ou entièrement sur mesure, à partir de 800 €. Vos produits bien présentés, un panier simple et un paiement sans détour.",
+        "caption": "Sauge, une boutique fictive imaginée pour cette démonstration."
+      },
+      "needs": {
+        "badge": "Côté acheteur",
+        "title": "Du premier coup d'œil au paiement",
+        "intro": "Chaque hésitation peut faire abandonner un panier. On enlève les obstacles un par un.",
+        "items": [
+          {
+            "title": "Des fiches produit complètes",
+            "description": "Photos, prix, tailles, stock, matières : l'acheteur trouve la réponse sans devoir vous écrire."
+          },
+          {
+            "title": "Un catalogue facile à parcourir",
+            "description": "Des catégories claires et des filtres utiles, que vous vendiez dix articles ou plusieurs centaines."
+          },
+          {
+            "title": "Un panier toujours à portée",
+            "description": "Le total est visible, les quantités se changent en un geste, et la commande se termine en peu d'étapes."
+          },
+          {
+            "title": "Livraison et retours sans mystère",
+            "description": "Frais, délais et conditions sont annoncés avant le paiement, pas découverts à la dernière étape."
+          }
+        ]
+      },
+      "options": {
+        "badge": "Deux solutions",
+        "title": "Shopify ou sur mesure ?",
+        "intro": "Les deux démarrent à 800 €. On choisit ensemble celle qui correspond à votre façon de vendre.",
+        "items": [
+          {
+            "title": "Shopify",
+            "description": "Pour gérer votre boutique vous-même, avec un outil éprouvé.",
+            "points": [
+              "Produits, stocks et commandes depuis une interface simple",
+              "Paiement et livraison déjà prévus dans l'outil",
+              "De nombreuses applications pour ajouter des fonctions",
+              "Abonnement Shopify à votre charge, en plus de la création"
+            ]
+          },
+          {
+            "title": "Sur mesure",
+            "description": "Pour une boutique qui ne ressemble à aucune autre.",
+            "points": [
+              "Design et parcours d'achat dessinés pour vos produits",
+              "Fonctions adaptées : personnalisation, devis, réservation",
+              "Pas d'abonnement à une plateforme de vente",
+              "Paiement par carte via Stripe, qui prélève ses frais"
+            ]
+          }
+        ]
+      },
+      "demo": {
+        "title": "Faites vos achats chez Sauge",
+        "description": "Filtrez le catalogue, remplissez le panier, changez les quantités et allez jusqu'au paiement. Il est simulé : aucune carte n'est demandée, rien n'est débité."
+      },
+      "pricesTitle": "Le prix de départ, sans détour",
+      "faq": {
+        "title": "Avant d'ouvrir boutique",
+        "items": [
+          {
+            "question": "Combien coûte une boutique en ligne ?",
+            "answer": "À partir de 800 €, sur Shopify comme sur mesure. Le prix final dépend surtout du nombre de produits à mettre en ligne et des fonctions demandées. Le devis le précise avant de commencer."
+          },
+          {
+            "question": "Shopify ou sur mesure, comment choisir ?",
+            "answer": "Shopify convient si vous voulez ajouter vos produits seul et vendre rapidement. Le sur mesure se justifie si votre façon de vendre sort de l'ordinaire ou si vous voulez un design vraiment à vous. On en parle pendant l'appel."
+          },
+          {
+            "question": "Y a-t-il des frais en plus de la création ?",
+            "answer": "Oui, et mieux vaut les connaître avant. Avec Shopify, vous payez l'abonnement directement à Shopify. Dans les deux cas, le prestataire de paiement prélève des frais sur chaque vente."
+          },
+          {
+            "question": "Pourrai-je ajouter des produits moi-même ?",
+            "answer": "Avec Shopify, oui, depuis votre espace de gestion, et on vous montre comment faire. Pour une boutique sur mesure, on peut prévoir un espace de gestion dans le devis, ou s'en charger avec l'offre Maintenance."
+          },
+          {
+            "question": "J'ai déjà une boutique physique, est-ce compatible ?",
+            "answer": "Oui. Vous pouvez commencer avec une sélection de produits, proposer le retrait sur place, puis agrandir le catalogue au fil des ventes."
+          }
+        ]
+      },
+      "cta": {
+        "title": "Parlons de votre boutique",
+        "description": "Un appel gratuit et sans engagement pour parler de vos produits et choisir la bonne solution.",
+        "button": "Réserver un appel"
+      }
+    }
+  },
   "hero": {
     "badge": "Growth Partner Agency",
     "titleBefore": "On scale votre marque DTC avec du",
@@ -601,7 +952,8 @@
           "Créateurs de contenu humains sur demande si le besoin l'exige",
           "Formats optimisés Meta & TikTok"
         ],
-        "cta": "Réserver un appel"
+        "cta": "Réserver un appel",
+        "recommended": true
       },
       {
         "tier": "25 vidéos par mois",

@@ -6,11 +6,13 @@ import { CheckIcon, CTA, Eyebrow, Footer } from "@/components/Landing";
 import Navbar from "@/components/Navbar";
 import PillLink from "@/components/PillLink";
 import { container, item, reveal } from "@/components/motion";
+import { PATHS } from "@/i18n/site";
 import { PROJECTS } from "./projects";
 import ProjectShot from "./ProjectShot";
 
 export default function Portfolio() {
   const t = useTranslations("portfolio");
+  const tMetiers = useTranslations("metiers");
   const locale = useLocale();
 
   return (
@@ -74,9 +76,12 @@ export default function Portfolio() {
                   ))}
                 </ul>
 
-                <PillLink href={`/${locale}/portfolio/${slug}`} className="mt-9">
-                  {t("open")}
-                </PillLink>
+                <div className="mt-9 flex flex-col items-stretch sm:items-start gap-3">
+                  <PillLink href={`/${locale}${PATHS[slug]}`}>{tMetiers(`${slug}.link`)}</PillLink>
+                  <PillLink href={`/${locale}/portfolio/${slug}`} tone="outline">
+                    {t("open")}
+                  </PillLink>
+                </div>
               </motion.div>
             </motion.article>
           );

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { getLocale, getTranslations } from "next-intl/server";
-import { languageUrls, PATHS, SITE_URL, type PageKey } from "./site";
+import { languageUrls, PATHS, SITE_URL, TRADES, type PageKey } from "./site";
 
 /* Pages qui ont leur propre image de partage dans public/og. */
-const WITH_IMAGE: PageKey[] = ["home", "dev", "ugc", "portfolio"];
+const WITH_IMAGE: PageKey[] = ["home", "dev", "ugc", "portfolio", ...TRADES];
 
 /** Métadonnées d'une page : textes de la section "meta" de messages/*.json, adresses et partage. */
 export async function pageMetadata(page: PageKey): Promise<Metadata> {

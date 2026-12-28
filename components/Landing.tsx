@@ -7,6 +7,7 @@ import { container, item, reveal } from "@/components/motion";
 import PillLink, { ArrowIcon } from "@/components/PillLink";
 import { PROJECTS } from "@/components/portfolio/projects";
 import ProjectShot from "@/components/portfolio/ProjectShot";
+import { PATHS, TRADES } from "@/i18n/site";
 import { GlossMark, VideoVisual, WebVisual } from "@/components/Visuals";
 
 type Variant = "ugc" | "dev";
@@ -215,12 +216,146 @@ type Offer = {
   description?: string;
   features: string[];
   cta: string;
+  recommended?: boolean;
 };
+
+/** `compact` : cartes étroites, à quatre par ligne. */
+function OfferCard({ offer, badge, compact }: { offer: Offer; badge: string; compact: boolean }) {
+  const highlighted = offer.recommended;
+  const muted = highlighted ? "text-white/85" : "text-text-muted";
+  // Sur la page web, les cartes sont rangées sous le titre (h3) de leur étape.
+  const Title = compact ? "h3" : "h4";
+
+  return (
+    <motion.div
+      variants={item}
+      className={`rounded-4xl ${compact ? "p-6" : "p-7 lg:p-10"} flex flex-col ${
+        highlighted
+          ? "glow-blue text-white shadow-[0_30px_60px_-25px_rgb(43_70_240/0.7)]"
+          : "bg-surface border border-line"
+      }`}
+    >
+      <div className="flex flex-wrap items-center justify-between gap-2 min-h-7">
+        <span className={`text-sm font-medium ${highlighted ? "text-white" : "text-primary"}`}>
+          {offer.tier}
+        </span>
+        {highlighted && (
+          <span className="rounded-full bg-white px-3 py-1 text-xs font-semibold text-primary">
+            {badge}
+          </span>
+        )}
+      </div>
+
+      <Title className="mt-3 text-2xl font-semibold tracking-tight">{offer.title}</Title>
+      {offer.description && (
+        <p className={`mt-3 leading-relaxed ${muted}`}>{offer.description}</p>
+      )}
+      <p
+        className={`mt-7 leading-none font-semibold tracking-tighter ${
+          compact ? "text-4xl md:text-[2.75rem]" : "text-[1.75rem] sm:text-4xl md:text-[1.75rem] lg:text-[2.75rem]"
+        }`}
+      >
+        {offer.price}
+        {offer.period && (
+          <span className={`block mt-2.5 text-sm font-normal tracking-normal ${muted}`}>
+            {offer.period}
+          </span>
+        )}
+      </p>
+
+      <ul
+        className={`mt-7 pt-7 border-t space-y-3.5 mb-9 flex-1 ${
+          highlighted ? "border-white/25" : "border-line"
+        }`}
+      >
+        {offer.features.map((feature) => (
+          <li key={feature} className="flex items-start gap-3">
+            <CheckIcon className={highlighted ? "text-white" : "text-primary"} />
+            <span>{feature}</span>
+          </li>
+        ))}
+      </ul>
+
+      <PillLink href="#contact" tone={highlighted ? "white" : "outline"}>
+        {offer.cta}
+      </PillLink>
+    </motion.div>
+  );
+}
+
+export type OfferStep = { label: string; title: string; note: string };
+
+/** Le « + » qui relie la création du site à son suivi. */
+export function PlusBadge({ className = "" }: { className?: string }) {
+  return (
+    <span
+      aria-hidden="true"
+      className={`grid size-14 shrink-0 place-items-center rounded-full bg-ink text-white ${className}`}
+    >
+      <svg width="22" height="22" viewBox="0 0 22 22" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
+        <path d="M11 3v16M3 11h16" />
+      </svg>
+    </span>
+  );
+}
+
+/** Offres web en deux étapes : une création, puis un suivi en option. */
+function WebOffers() {
+  const t = useTranslations("devpage.services");
+  const steps = t.raw("steps") as OfferStep[];
+  // Ordre des offres : site vitrine, boutique en ligne, maintenance, maintenance + SEO.
+  const [website, shop, care, careSeo] = t.raw("offers") as Offer[];
+  const groups = [[website, shop], [care, careSeo]];
+  const examples = [[website, care], [shop, careSeo]];
+
+  return (
+    <>
+      {steps.map((step, i) => (
+        <div key={step.label}>
+          {i > 0 && (
+            <motion.div variants={item} className="my-10 flex items-center gap-5">
+              <span className="h-px flex-1 bg-line" />
+              <PlusBadge />
+              <span className="h-px flex-1 bg-line" />
+            </motion.div>
+          )}
+          <motion.div variants={item} className="mb-6 flex flex-wrap items-end justify-between gap-x-8 gap-y-2">
+            <div>
+              <p className="text-sm font-medium text-primary">{step.label}</p>
+              <h3 className="mt-2 text-2xl md:text-3xl font-semibold tracking-tight">{step.title}</h3>
+            </div>
+            <p className="text-text-muted">{step.note}</p>
+          </motion.div>
+          <div className="grid items-stretch gap-5 md:grid-cols-2">
+            {groups[i].map((offer) => (
+              <OfferCard key={offer.title} offer={offer} badge={t("recommendedBadge")} compact={false} />
+            ))}
+          </div>
+        </div>
+      ))}
+
+      <motion.div variants={item} className="mt-12">
+        <h3 className="font-semibold">{t("examplesLabel")}</h3>
+        <ul className="mt-4 grid gap-5 md:grid-cols-2">
+          {examples.map(([creation, followUp]) => (
+            <li key={creation.title} className="rounded-3xl bg-panel px-6 py-5">
+              <p className="text-text-muted">
+                {creation.title} + {followUp.title}
+              </p>
+              <p className="mt-1 text-lg font-semibold tracking-tight">
+                {creation.price}, {t("then")} {followUp.price}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </motion.div>
+    </>
+  );
+}
 
 function Services({ variant }: SectionProps) {
   const t = useTranslations(ns(variant, "services"));
   const offers = t.raw("offers") as Offer[];
-  const compact = offers.length > 3;
 
   return (
     <section id="services" className="bg-band">
@@ -233,73 +368,15 @@ function Services({ variant }: SectionProps) {
           )}
         </motion.div>
 
-        <div
-          className={`grid items-stretch gap-5 ${
-            compact ? "sm:grid-cols-2 xl:grid-cols-4" : "lg:grid-cols-3"
-          }`}
-        >
-          {offers.map((offer, i) => {
-            const highlighted = i === 1;
-            const muted = highlighted ? "text-white/85" : "text-text-muted";
-
-            return (
-              <motion.div
-                key={offer.title}
-                variants={item}
-                className={`rounded-4xl ${compact ? "p-6" : "p-7 xl:p-8"} flex flex-col ${
-                  highlighted
-                    ? "glow-blue text-white shadow-[0_30px_60px_-25px_rgb(43_70_240/0.7)]"
-                    : "bg-surface border border-line"
-                }`}
-              >
-                <div className="flex flex-wrap items-center justify-between gap-2 min-h-7">
-                  <span className={`text-sm font-medium ${highlighted ? "text-white" : "text-primary"}`}>
-                    {offer.tier}
-                  </span>
-                  {highlighted && (
-                    <span className="rounded-full bg-white px-3 py-1 text-xs font-semibold text-primary">
-                      {t("recommendedBadge")}
-                    </span>
-                  )}
-                </div>
-
-                <h3 className="mt-3 text-2xl font-semibold tracking-tight">{offer.title}</h3>
-                {offer.description && (
-                  <p className={`mt-3 leading-relaxed ${muted}`}>{offer.description}</p>
-                )}
-                <p
-                  className={`mt-7 leading-none font-semibold tracking-tighter ${
-                    compact ? "text-4xl md:text-[2.75rem]" : "text-[1.625rem] sm:text-4xl lg:text-[1.625rem] xl:text-[2rem]"
-                  }`}
-                >
-                  {offer.price}
-                  {offer.period && (
-                    <span className={`block mt-2.5 text-sm font-normal tracking-normal ${muted}`}>
-                      {offer.period}
-                    </span>
-                  )}
-                </p>
-
-                <ul
-                  className={`mt-7 pt-7 border-t space-y-3.5 mb-9 flex-1 ${
-                    highlighted ? "border-white/25" : "border-line"
-                  }`}
-                >
-                  {offer.features.map((feature) => (
-                    <li key={feature} className="flex items-start gap-3">
-                      <CheckIcon className={highlighted ? "text-white" : "text-primary"} />
-                      <span>{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-
-                <PillLink href="#contact" tone={highlighted ? "white" : "outline"}>
-                  {offer.cta}
-                </PillLink>
-              </motion.div>
-            );
-          })}
-        </div>
+        {variant === "dev" ? (
+          <WebOffers />
+        ) : (
+          <div className="grid items-stretch gap-5 sm:grid-cols-2 xl:grid-cols-4">
+            {offers.map((offer) => (
+              <OfferCard key={offer.title} offer={offer} badge={t("recommendedBadge")} compact />
+            ))}
+          </div>
+        )}
       </motion.div>
     </section>
   );
@@ -354,17 +431,27 @@ export function Footer({ variant }: SectionProps) {
   const t = useTranslations("footer");
   const tStart = useTranslations("start");
   const tNav = useTranslations("nav");
+  const tMetiers = useTranslations("metiers");
   const locale = useLocale();
   const link = "hover:text-primary transition-colors";
 
   return (
     <footer className="bg-bg py-8">
+      {variant === "dev" && (
+        <div className="max-w-7xl mx-auto px-6 mb-8 pb-8 border-b border-line grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          {TRADES.map((trade) => (
+            <PillLink key={trade} href={`/${locale}${PATHS[trade]}`}>
+              {tMetiers(`${trade}.link`)}
+            </PillLink>
+          ))}
+        </div>
+      )}
       <div className="max-w-7xl mx-auto px-6 flex flex-col lg:flex-row justify-between items-center gap-4 text-sm text-text-muted">
-        <span>
+        <span className="shrink-0">
           © {new Date().getFullYear()} SkaleFlow. {t("rights")}
         </span>
 
-        <div className="flex flex-wrap justify-center gap-x-6 gap-y-3">
+        <div className="flex flex-wrap justify-center gap-x-5 gap-y-3">
           {variant === "dev" && (
             <Link href={`/${locale}`} className={link}>
               {tStart("back")}
